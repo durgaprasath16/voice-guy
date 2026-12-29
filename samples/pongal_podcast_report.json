@@ -1,0 +1,834 @@
+{
+  "title": "Pongal: The Tamil Harvest Festival — 17-Language Special Podcast (Including Tanglish)",
+  "subtitle": "Single Continuous Broadcast-Mastered Track • 17 Languages × ~30s Each • Authentic 2-Host Expressions",
+  "filename": "pongal_multilingual_podcast_master.mp3",
+  "raw_filename": "pongal_multilingual_podcast_raw.mp3",
+  "srt_filename": "pongal_multilingual_podcast.srt",
+  "language_count": 17,
+  "total_duration_sec": 532.74,
+  "file_size_mb": 12.19,
+  "production_elapsed_sec": 141.86,
+  "mastering_preset": "indian_cinema_dub (-16 LUFS Podcast & Native Consonant Clarity)",
+  "qc_before": {
+    "duration_sec": 529.94,
+    "sample_rate": 24000,
+    "channels": 1,
+    "integrated_lufs": -17.6,
+    "true_peak_dbtp": -0.5,
+    "lra_lu": 2.8,
+    "rms_dbfs": -17.64,
+    "peak_dbfs": -0.79,
+    "crest_factor_db": 16.85,
+    "noise_floor_dbfs": -68.81,
+    "snr_db": 54.4,
+    "spectral_balance_pct": {
+      "sub_rumble_20_80hz": 0.4,
+      "chest_warmth_80_250hz": 30.8,
+      "boxy_mud_250_600hz": 47.4,
+      "presence_2_5khz": 2.3,
+      "sibilance_5_9khz": 1.2,
+      "air_9_12khz": 0.5
+    },
+    "broadcast_compliant": false,
+    "acx_compliant": false,
+    "engineer_notes": [
+      "True Peak (-0.5 dBTP) is hot — apply brickwall true-peak limiting to -1.0 dBTP to prevent streaming codec clipping.",
+      "Broadcast loudness (-17.6 LUFS, True Peak -0.5 dBTP) is right in the streaming sweet spot.",
+      "Clean vocal signal-to-noise ratio (54.4 dB SNR) with healthy dynamic crest factor (16.85 dB)."
+    ]
+  },
+  "qc_after": {
+    "duration_sec": 532.74,
+    "sample_rate": 44100,
+    "channels": 2,
+    "integrated_lufs": -16.2,
+    "true_peak_dbtp": -1.9,
+    "lra_lu": 2.2,
+    "rms_dbfs": -19.17,
+    "peak_dbfs": -1.88,
+    "crest_factor_db": 17.29,
+    "noise_floor_dbfs": -33.81,
+    "snr_db": 17.6,
+    "spectral_balance_pct": {
+      "sub_rumble_20_80hz": 0.4,
+      "chest_warmth_80_250hz": 38.7,
+      "boxy_mud_250_600hz": 39.2,
+      "presence_2_5khz": 3.5,
+      "sibilance_5_9khz": 1.5,
+      "air_9_12khz": 0.7
+    },
+    "broadcast_compliant": true,
+    "acx_compliant": false,
+    "engineer_notes": [
+      "Broadcast loudness (-16.2 LUFS, True Peak -1.9 dBTP) is right in the streaming sweet spot.",
+      "Moderate background noise floor (SNR 17.6 dB) — run Voice Isolator before final mastering."
+    ]
+  },
+  "chapters": [
+    {
+      "index": 1,
+      "code": "ta",
+      "name": "Tamil (தமிழ்)",
+      "badge": "Native Tamil",
+      "voices": [
+        "ta-IN-PallaviNeural",
+        "ta-IN-ValluvarNeural"
+      ],
+      "start_sec": 0.8,
+      "end_sec": 30.8,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 28.43,
+      "tempo_applied": 0.948,
+      "turns": [
+        {
+          "speaker": "Host A (Pallavi)",
+          "expression": "cheerful",
+          "text": "அனைவருக்கும் இனிய பொங்கல் நல்வாழ்த்துக்கள்! இன்று தமிழர்களின் அறுவடைத் திருநாளான பொங்கலைக் கொண்டாடுகிறோம்.",
+          "rel_start": 0.0,
+          "rel_end": 6.98
+        },
+        {
+          "speaker": "Host B (Valluvar)",
+          "expression": "storyteller",
+          "text": "ஆமாம்! போகியில் புதிய தொடக்கம், தை முதல் நாளில் சூரிய பகவானுக்கும் உழவர்களுக்கும் நன்றி சொல்கிறோம்.",
+          "rel_start": 7.19,
+          "rel_end": 15.49
+        },
+        {
+          "speaker": "Host A (Pallavi)",
+          "expression": "excited",
+          "text": "புதிய மண் பானையில் பச்சரிசியும் வெல்லமும் பொங்கும்போது, குடும்பமே பொங்கலோ பொங்கல் என ஆர்ப்பரிப்பது மறக்க முடியாதது!",
+          "rel_start": 15.7,
+          "rel_end": 22.61
+        },
+        {
+          "speaker": "Host B (Valluvar)",
+          "expression": "cheerful",
+          "text": "மாட்டுப் பொங்கல், காணும் பொங்கல், இனிப்பு கரும்புடன் மகிழ்ச்சி பொங்கட்டும்! இனிய பொங்கல் வாழ்த்துக்கள்!",
+          "rel_start": 22.82,
+          "rel_end": 29.98
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "code": "tanglish",
+      "name": "Tanglish (தமிழ் + English)",
+      "badge": "Chennai Tanglish",
+      "voices": [
+        "ta-IN-PallaviNeural",
+        "ta-IN-ValluvarNeural"
+      ],
+      "start_sec": 31.88,
+      "end_sec": 61.88,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 33.28,
+      "tempo_applied": 1.109,
+      "turns": [
+        {
+          "speaker": "RJ Pallavi (Tanglish)",
+          "expression": "cheerful",
+          "text": "வணக்கம் மக்களே! Welcome to our Pongal special podcast! இன்னைக்கு festival vibe உண்மையிலேயே next level, இல்லையா?",
+          "rel_start": 0.0,
+          "rel_end": 7.57
+        },
+        {
+          "speaker": "RJ Valluvar (Tanglish)",
+          "expression": "excited",
+          "text": "ஆமாங்க, totally! வாசல்ல colorful கோலம், fresh கரும்பு, அப்புறம் மண் பானையில சர்க்கரைப் பொங்கல் பொங்கும்போது, பொங்கலோ பொங்கல்!",
+          "rel_start": 7.74,
+          "rel_end": 15.61
+        },
+        {
+          "speaker": "RJ Pallavi (Tanglish)",
+          "expression": "storyteller",
+          "text": "Bhogi-ல ஆரம்பிச்சு Thai Pongal, Mattu Pongal, Kaanum Pongal வரைக்கும், இது farmers-க்கும் nature-க்கும் நன்றி சொல்ற pure gratitude festival!",
+          "rel_start": 15.78,
+          "rel_end": 23.84
+        },
+        {
+          "speaker": "RJ Valluvar (Tanglish)",
+          "expression": "cheerful",
+          "text": "Hot சர்க்கரைப் பொங்கல், family time, non-stop happiness. எல்லாருக்கும் super joyful Happy Pongal!",
+          "rel_start": 24.01,
+          "rel_end": 30.0
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "code": "en-IN",
+      "name": "Indian English",
+      "badge": "Indian English",
+      "voices": [
+        "en-IN-NeerjaExpressiveNeural",
+        "en-IN-PrabhatNeural"
+      ],
+      "start_sec": 62.96,
+      "end_sec": 93.86,
+      "duration_sec": 30.9,
+      "raw_duration_sec": 30.9,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Ananya (EN-IN)",
+          "expression": "cheerful",
+          "text": "Welcome to our festive podcast celebrating Pongal, Tamil Nadu's vibrant four-day harvest festival of gratitude!",
+          "rel_start": 0.0,
+          "rel_end": 6.35
+        },
+        {
+          "speaker": "Prabhat (EN-IN)",
+          "expression": "storyteller",
+          "text": "It begins with Bhogi bonfires, followed by Thai Pongal, honouring the Sun God, nature, and our hardworking farmers.",
+          "rel_start": 6.55,
+          "rel_end": 15.82
+        },
+        {
+          "speaker": "Ananya (EN-IN)",
+          "expression": "excited",
+          "text": "When sweet rice and jaggery boil over a terracotta pot, everyone cheers Pongalo Pongal! It symbolizes overflowing abundance.",
+          "rel_start": 16.02,
+          "rel_end": 23.92
+        },
+        {
+          "speaker": "Prabhat (EN-IN)",
+          "expression": "cheerful",
+          "text": "With Mattu Pongal, Kaanum Pongal, colorful kolams, and fresh sugarcane, we wish you a very Happy Pongal!",
+          "rel_start": 24.12,
+          "rel_end": 30.9
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "code": "hi",
+      "name": "Hindi (हिन्दी)",
+      "badge": "Indian Native",
+      "voices": [
+        "hi-IN-SwaraNeural",
+        "hi-IN-MadhurNeural"
+      ],
+      "start_sec": 94.94,
+      "end_sec": 124.94,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 29.63,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Swara (Hindi)",
+          "expression": "cheerful",
+          "text": "नमस्ते दोस्तों! आज के पॉडकास्ट में हम तमिलनाडु के प्यारे फसल उत्सव, पोंगल का जश्न मना रहे हैं!",
+          "rel_start": 0.0,
+          "rel_end": 7.55
+        },
+        {
+          "speaker": "Madhur (Hindi)",
+          "expression": "storyteller",
+          "text": "जी हाँ! भोगी से शुरू होने वाले इस त्योहार में सूर्य देव और किसानों का दिल से आभार माना जाता है।",
+          "rel_start": 7.75,
+          "rel_end": 16.32
+        },
+        {
+          "speaker": "Swara (Hindi)",
+          "expression": "excited",
+          "text": "मिट्टी के नए बर्तन में दूध, चावल और गुड़ उबलने पर पूरा परिवार खुशी से बोलता है, पोंगलो पोंगल!",
+          "rel_start": 16.52,
+          "rel_end": 22.91
+        },
+        {
+          "speaker": "Madhur (Hindi)",
+          "expression": "cheerful",
+          "text": "मीठे गन्ने, रंगोली और मट्टू व कानुम पोंगल के संग, आप सभी को पोंगल की ढेर सारी शुभकामनाएँ!",
+          "rel_start": 23.11,
+          "rel_end": 29.63
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "code": "te",
+      "name": "Telugu (తెలుగు)",
+      "badge": "Indian Native",
+      "voices": [
+        "te-IN-ShrutiNeural",
+        "te-IN-MohanNeural"
+      ],
+      "start_sec": 126.02,
+      "end_sec": 156.02,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 28.28,
+      "tempo_applied": 0.943,
+      "turns": [
+        {
+          "speaker": "Shruti (Telugu)",
+          "expression": "cheerful",
+          "text": "నమస్కారం! ఈ రోజు మన ప్రత్యేక పాడ్‌కాస్ట్‌లో తమిళ పంటల పండుగ పొంగల్ విశేషాలు తెలుసుకుందాం.",
+          "rel_start": 0.0,
+          "rel_end": 6.78
+        },
+        {
+          "speaker": "Mohan (Telugu)",
+          "expression": "storyteller",
+          "text": "అవును! భోగి మంటలతో మొదలై, థాయ్ పొంగల్ రోజున సూర్య భగవానుడికి మరియు రైతులకు కృతజ్ఞతలు తెలుపుతారు.",
+          "rel_start": 6.99,
+          "rel_end": 16.45
+        },
+        {
+          "speaker": "Shruti (Telugu)",
+          "expression": "excited",
+          "text": "కొత్త మట్టి కుండలో పాలు, బియ్యం, బెల్లం పొంగేటప్పుడు అందరూ పొంగలో పొంగల్ అని నినదించడం అద్భుతం!",
+          "rel_start": 16.67,
+          "rel_end": 22.7
+        },
+        {
+          "speaker": "Mohan (Telugu)",
+          "expression": "cheerful",
+          "text": "రంగురంగుల ముగ్గులు, తియ్యని చెరకుతో ప్రతి ఇల్లు కళకళలాడాలి. మీ అందరికీ పొంగల్ శుభాకాంక్షలు!",
+          "rel_start": 22.91,
+          "rel_end": 29.99
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "code": "kn",
+      "name": "Kannada (ಕನ್ನಡ)",
+      "badge": "Indian Native",
+      "voices": [
+        "kn-IN-SapnaNeural",
+        "kn-IN-GaganNeural"
+      ],
+      "start_sec": 157.1,
+      "end_sec": 187.1,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 26.38,
+      "tempo_applied": 0.91,
+      "turns": [
+        {
+          "speaker": "Sapna (Kannada)",
+          "expression": "cheerful",
+          "text": "ನಮಸ್ಕಾರ ಸ್ನೇಹಿತರೆ! ಇಂದಿನ ಪಾಡ್‌ಕಾస్ట్‌ನಲ್ಲಿ ತಮಿಳುನಾಡಿನ ಸುಗ್ಗಿ ಹಬ್ಬವಾದ ಪೊಂಗಲ್ ಬಗ್ಗೆ ಮಾತನಾಡೋಣ.",
+          "rel_start": 0.0,
+          "rel_end": 6.77
+        },
+        {
+          "speaker": "Gagan (Kannada)",
+          "expression": "storyteller",
+          "text": "ಹೌದು! ಭೋಗಿಯಿಂದ ಶುರುವಾಗುವ ಈ ಹಬ್ಬದಲ್ಲಿ ಸೂರ್ಯ ದೇವರಿಗೆ, ಪ್ರಕೃತಿಗೆ ಮತ್ತು ರೈತರಿಗೆ ಧನ್ಯವಾದ ಸಲ್ಲಿಸುತ್ತಾರೆ.",
+          "rel_start": 6.99,
+          "rel_end": 15.47
+        },
+        {
+          "speaker": "Sapna (Kannada)",
+          "expression": "excited",
+          "text": "ಹೊಸ ಮಣ್ಣಿನ ಮಡಕೆಯಲ್ಲಿ ಹಾಲು, ಅಕ್ಕಿ, ಬೆಲ್ಲ ಉಕ್ಕಿ ಬರುವಾಗ ಎಲ್ಲರೂ ಪೊಂಗಲೋ ಪೊಂಗಲ್ ಎಂದು ಕೂಗುವುದು ಎಷ್ಟು ಸೊಗಸು!",
+          "rel_start": 15.69,
+          "rel_end": 21.82
+        },
+        {
+          "speaker": "Gagan (Kannada)",
+          "expression": "cheerful",
+          "text": "ಸಿಹಿ ಕಬ್ಬು, ರಂಗೋಲಿ, ಮಟ್ಟು ಹಾಗೂ ಕಾಣುಮ್ ಪೊಂಗಲ್ ಸಂಭ್ರಮ ಸಮೃದ್ಧಿ ತರಲಿ. ಎಲ್ಲರಿಗೂ ಪೊಂಗಲ್ ಶುಭಾಶಯಗಳು!",
+          "rel_start": 22.04,
+          "rel_end": 28.99
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "code": "ml",
+      "name": "Malayalam (മലയാളം)",
+      "badge": "Indian Native",
+      "voices": [
+        "ml-IN-SobhanaNeural",
+        "ml-IN-MidhunNeural"
+      ],
+      "start_sec": 188.18,
+      "end_sec": 218.55,
+      "duration_sec": 30.37,
+      "raw_duration_sec": 30.37,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Sobhana (Malayalam)",
+          "expression": "cheerful",
+          "text": "നമസ്കാരം കൂട്ടുകാരെ! ഇന്നത്തെ നമ്മുടെ പ്രത്യേക പോഡ്‌കാസ്റ്റിൽ തമിഴ്നാടിന്റെ പ്രിയപ്പെട്ട വിളവെടുപ്പ് ഉത്സവമായ പൊങ്കലിനെക്കുറിച്ചാണ് സംസാരിക്കുന്നത്.",
+          "rel_start": 0.0,
+          "rel_end": 7.69
+        },
+        {
+          "speaker": "Midhun (Malayalam)",
+          "expression": "storyteller",
+          "text": "അതെ! ഭോഗി ആഘോഷത്തോടെ തുടങ്ങുന്ന ഈ നാലു ദിവസത്തെ ഉത്സവത്തിൽ സൂര്യഭഗവാനും കർഷകർക്കും പ്രകൃതിക്കും നന്ദി അർപ്പിക്കുന്നു.",
+          "rel_start": 7.91,
+          "rel_end": 15.93
+        },
+        {
+          "speaker": "Sobhana (Malayalam)",
+          "expression": "excited",
+          "text": "പുതിയ മൺകലത്തിൽ പാലും പച്ചരിയും ശർക്കരയും തിളച്ചു തൂവുമ്പോൾ എല്ലാവരും ചേർന്ന് പൊങ്കലോ പൊങ്കൽ എന്ന് ആർത്തുവിളിക്കുന്നത് കാണാൻ എന്ത് ഭംഗിയാണ്!",
+          "rel_start": 16.15,
+          "rel_end": 22.56
+        },
+        {
+          "speaker": "Midhun (Malayalam)",
+          "expression": "cheerful",
+          "text": "മധുരമുള്ള കരിമ്പും വർണ്ണക്കോളങ്ങളും മാട്ടുപ്പൊങ്കലും കാണുംപൊങ്കലും എല്ലാവർക്കും ഐശ്വര്യം കൊണ്ടുവരട്ടെ. ഏവർക്കും ഹൃദയം നിറഞ്ഞ പൊങ്കൽ ആശംസകൾ!",
+          "rel_start": 22.78,
+          "rel_end": 30.37
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "code": "mr",
+      "name": "Marathi (मराठी)",
+      "badge": "Indian Native",
+      "voices": [
+        "mr-IN-AarohiNeural",
+        "mr-IN-ManoharNeural"
+      ],
+      "start_sec": 219.63,
+      "end_sec": 249.63,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 29.09,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Aarohi (Marathi)",
+          "expression": "cheerful",
+          "text": "नमस्कार! आजच्या खास पॉडकास्टमध्ये आपण तमिळनाडूतील सुगीच्या सणाबद्दल, पोंगलद्दल बोलणार आहोत.",
+          "rel_start": 0.0,
+          "rel_end": 7.42
+        },
+        {
+          "speaker": "Manohar (Marathi)",
+          "expression": "storyteller",
+          "text": "होय! भोगीपासून सुरू होणाऱ्या या सणात सूर्यदेव, निसर्ग आणि शेतकऱ्यांचे मनःपूर्वक आभार मानले जातात.",
+          "rel_start": 7.62,
+          "rel_end": 16.65
+        },
+        {
+          "speaker": "Aarohi (Marathi)",
+          "expression": "excited",
+          "text": "मातीच्या भांड्यात दूध, तांदूळ आणि गूळ उकळताना सगळे आनंदाने पोंगलो पोंगल असा जयघोष करतात!",
+          "rel_start": 16.85,
+          "rel_end": 23.21
+        },
+        {
+          "speaker": "Manohar (Marathi)",
+          "expression": "cheerful",
+          "text": "सुंदर रांगोळी, गोड ऊस आणि कौटुंबिक आनंदासह सर्वांना पोंगलच्या हार्दिक शुभेच्छा!",
+          "rel_start": 23.41,
+          "rel_end": 29.09
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "code": "bn",
+      "name": "Bengali (বাংলা)",
+      "badge": "Indian Native",
+      "voices": [
+        "bn-IN-TanishaaNeural",
+        "bn-IN-BashkarNeural"
+      ],
+      "start_sec": 250.71,
+      "end_sec": 280.71,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 27.38,
+      "tempo_applied": 0.913,
+      "turns": [
+        {
+          "speaker": "Tanishaa (Bengali)",
+          "expression": "cheerful",
+          "text": "নমস্কার বন্ধুরা! আজকের বিশেষ পডকাস্টে আমরা উদযাপন করছি তামিলনাড়ুর ফসল কাটার উৎসব, পোঙ্গল!",
+          "rel_start": 0.0,
+          "rel_end": 7.79
+        },
+        {
+          "speaker": "Bashkar (Bengali)",
+          "expression": "storyteller",
+          "text": "ঠিক বলেছেন! ভোগী দিয়ে শুরু হয়ে থাই পোঙ্গলে সূর্যদেব, প্রকৃতি আর কৃষকদের কৃতজ্ঞতা জানানো হয়।",
+          "rel_start": 8.01,
+          "rel_end": 16.47
+        },
+        {
+          "speaker": "Tanishaa (Bengali)",
+          "expression": "excited",
+          "text": "নতুন মাটির হাঁড়িতে দুধ, চাল আর গুড় উথলে উঠলে সবাই আনন্দে ধ্বনি তোলে, পোঙ্গলো পোঙ্গল!",
+          "rel_start": 16.69,
+          "rel_end": 22.73
+        },
+        {
+          "speaker": "Bashkar (Bengali)",
+          "expression": "cheerful",
+          "text": "রঙিন আলপনা, মিষ্টি আখ আর পরিবারের ভালোবাসায় জীবন ভরে উঠুক। সবাইকে জানাই শুভ পোঙ্গল!",
+          "rel_start": 22.94,
+          "rel_end": 29.99
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "code": "gu",
+      "name": "Gujarati (ગુજરાતી)",
+      "badge": "Indian Native",
+      "voices": [
+        "gu-IN-DhwaniNeural",
+        "gu-IN-NiranjanNeural"
+      ],
+      "start_sec": 281.79,
+      "end_sec": 311.79,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 29.74,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Dhwani (Gujarati)",
+          "expression": "cheerful",
+          "text": "નમસ્તે મિત્રો! આજના પોડકાસ્ટમાં આપણે તમિલનાડુના ભવ્ય લણણીના તહેવાર, પોંગલ વિશે વાત કરીશું.",
+          "rel_start": 0.0,
+          "rel_end": 7.88
+        },
+        {
+          "speaker": "Niranjan (Gujarati)",
+          "expression": "storyteller",
+          "text": "બિલકુલ! ભોગીથી શરૂ થતા આ ઉત્સવમાં સૂર્યદેવ, પ્રકૃતિ અને ખેડૂતોનો હૃદયપૂર્વક આભાર મનાય છે.",
+          "rel_start": 8.08,
+          "rel_end": 17.24
+        },
+        {
+          "speaker": "Dhwani (Gujarati)",
+          "expression": "excited",
+          "text": "માટીના ઘડામાં દૂધ, ચોખા અને ગોળ ઉભરાય ત્યારે સૌ ખુશીથી બોલી ઉઠે છે, પોંગલો પોંગલ!",
+          "rel_start": 17.44,
+          "rel_end": 23.74
+        },
+        {
+          "speaker": "Niranjan (Gujarati)",
+          "expression": "cheerful",
+          "text": "રંગોળી, મીઠી શેરડી અને પરિવારની ખુશીઓ સાથે સૌને પોંગલની હાર્દિક શુભેચ્છાઓ!",
+          "rel_start": 23.94,
+          "rel_end": 29.74
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "code": "ur",
+      "name": "Urdu (اردو)",
+      "badge": "Indian Native",
+      "voices": [
+        "ur-IN-GulNeural",
+        "ur-IN-SalmanNeural"
+      ],
+      "start_sec": 312.87,
+      "end_sec": 342.87,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 29.25,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Gul (Urdu)",
+          "expression": "cheerful",
+          "text": "السلام علیکم دوستو! آج کے پوڈکاسٹ میں ہم تمل ناڈو کے خوبصورت فصلی تہوار، پونگل کا ذکر کر رہے ہیں۔",
+          "rel_start": 0.0,
+          "rel_end": 7.57
+        },
+        {
+          "speaker": "Salman (Urdu)",
+          "expression": "storyteller",
+          "text": "جی ہاں! بھوگی سے شروع ہونے والے اس تہوار میں سورج، قدرت اور کسانوں کا شکریہ ادا کیا جاتا ہے۔",
+          "rel_start": 7.77,
+          "rel_end": 15.85
+        },
+        {
+          "speaker": "Gul (Urdu)",
+          "expression": "excited",
+          "text": "مٹی کی ہانڈی میں دودھ، چاول اور گڑ ابل کر باہر آئیں تو پورا خاندان پکارتا ہے، پونگلو پونگل!",
+          "rel_start": 16.05,
+          "rel_end": 22.12
+        },
+        {
+          "speaker": "Salman (Urdu)",
+          "expression": "cheerful",
+          "text": "میٹھے گنے، رنگین کولم اور اپنوں کی محبت سے بھرا یہ تہوار مبارک ہو۔ آپ سب کو پونگل مبارک!",
+          "rel_start": 22.32,
+          "rel_end": 29.25
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "code": "es",
+      "name": "Spanish (Español)",
+      "badge": "Global",
+      "voices": [
+        "es-MX-DaliaNeural",
+        "es-ES-AlvaroNeural"
+      ],
+      "start_sec": 343.95,
+      "end_sec": 373.95,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 31.42,
+      "tempo_applied": 1.047,
+      "turns": [
+        {
+          "speaker": "Dalia (Spanish)",
+          "expression": "cheerful",
+          "text": "¡Hola a todos! Bienvenidos a nuestro pódcast especial sobre Pongal, el vibrante festival tamil de la cosecha en el sur de la India.",
+          "rel_start": 0.0,
+          "rel_end": 7.07
+        },
+        {
+          "speaker": "Alvaro (Spanish)",
+          "expression": "storyteller",
+          "text": "Durante cuatro días maravillosos, desde Bhogi hasta Kaanum Pongal, las familias agradecen al sol, a la naturaleza y a los agricultores por una cosecha abundante.",
+          "rel_start": 7.28,
+          "rel_end": 16.27
+        },
+        {
+          "speaker": "Dalia (Spanish)",
+          "expression": "excited",
+          "text": "Cuando el arroz con leche y panela hierve y se desborda de la olla de barro, todos celebran gritando: ¡Pongalo Pongal! Es un símbolo hermoso de prosperidad.",
+          "rel_start": 16.48,
+          "rel_end": 24.04
+        },
+        {
+          "speaker": "Alvaro (Spanish)",
+          "expression": "cheerful",
+          "text": "Con caña de azúcar fresca, diseños coloridos de kolam y alegría en familia, les deseamos a todos un muy feliz Pongal!",
+          "rel_start": 24.25,
+          "rel_end": 30.0
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "code": "fr",
+      "name": "French (Français)",
+      "badge": "Global",
+      "voices": [
+        "fr-FR-DeniseNeural",
+        "fr-FR-HenriNeural"
+      ],
+      "start_sec": 375.03,
+      "end_sec": 405.64,
+      "duration_sec": 30.61,
+      "raw_duration_sec": 30.61,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Denise (French)",
+          "expression": "cheerful",
+          "text": "Bonjour à tous ! Bienvenue dans notre podcast dédié à Pongal, la magnifique fête tamoule des moissons célébrée dans le sud de l'Inde.",
+          "rel_start": 0.0,
+          "rel_end": 7.39
+        },
+        {
+          "speaker": "Henri (French)",
+          "expression": "storyteller",
+          "text": "Pendant quatre jours lumineux, de Bhogi à Kaanum Pongal, les familles remercient le soleil, la terre nourricière et les agriculteurs pour leur récolte généreuse.",
+          "rel_start": 7.61,
+          "rel_end": 16.59
+        },
+        {
+          "speaker": "Denise (French)",
+          "expression": "excited",
+          "text": "Lorsque le riz au lait sucré déborde du pot en terre cuite, toute la maison s'écrie avec joie : Pongalo Pongal ! Un instant plein de chaleur et d'abondance.",
+          "rel_start": 16.81,
+          "rel_end": 24.6
+        },
+        {
+          "speaker": "Henri (French)",
+          "expression": "cheerful",
+          "text": "Entre canne à sucre fraîche, kolams colorés et retrouvailles familiales, nous vous souhaitons à toutes et à tous un merveilleux Pongal !",
+          "rel_start": 24.82,
+          "rel_end": 30.61
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "code": "de",
+      "name": "German (Deutsch)",
+      "badge": "Global",
+      "voices": [
+        "de-DE-KatjaNeural",
+        "de-DE-ConradNeural"
+      ],
+      "start_sec": 406.72,
+      "end_sec": 437.31,
+      "duration_sec": 30.59,
+      "raw_duration_sec": 30.59,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Katja (German)",
+          "expression": "cheerful",
+          "text": "Hallo und herzlich willkommen zu unserem Podcast über Pongal, das strahlende tamilische Erntedankfest in Südindien!",
+          "rel_start": 0.0,
+          "rel_end": 7.11
+        },
+        {
+          "speaker": "Conrad (German)",
+          "expression": "storyteller",
+          "text": "Vier Tage lang feiern Familien von Bhogi bis Kaanum Pongal und danken der Sonne, der Natur und den Bauern für eine reiche Ernte.",
+          "rel_start": 7.33,
+          "rel_end": 15.19
+        },
+        {
+          "speaker": "Katja (German)",
+          "expression": "excited",
+          "text": "Wenn der süße Milchreis im traditionellen Tontopf überkocht, jubeln alle voller Freude: Pongalo Pongal! Das steht für Glück und Überfluss.",
+          "rel_start": 15.41,
+          "rel_end": 24.07
+        },
+        {
+          "speaker": "Conrad (German)",
+          "expression": "cheerful",
+          "text": "Mit frischem Zuckerrohr, farbenfrohen Kolam-Mustern und herzlicher Gemeinschaft wünschen wir euch allen ein wunderbares Pongal-Fest!",
+          "rel_start": 24.29,
+          "rel_end": 30.59
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "code": "ja",
+      "name": "Japanese (日本語)",
+      "badge": "Global",
+      "voices": [
+        "ja-JP-NanamiNeural",
+        "ja-JP-KeitaNeural"
+      ],
+      "start_sec": 438.39,
+      "end_sec": 468.39,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 28.69,
+      "tempo_applied": 0.956,
+      "turns": [
+        {
+          "speaker": "Nanami (Japanese)",
+          "expression": "cheerful",
+          "text": "みなさんこんにちは！今日は南インド・タミルの美しい収穫祭、ポンガルをご紹介します。",
+          "rel_start": 0.0,
+          "rel_end": 7.4
+        },
+        {
+          "speaker": "Keita (Japanese)",
+          "expression": "storyteller",
+          "text": "四日間のお祭りでは、太陽と自然の恵み、そして農家の方々へ心から感謝を捧げます。",
+          "rel_start": 7.61,
+          "rel_end": 15.03
+        },
+        {
+          "speaker": "Nanami (Japanese)",
+          "expression": "excited",
+          "text": "新しい土鍋でお米とミルク、黒糖がふきこぼれる瞬間、みんなで「ポンガロ・ポンガル！」と歓声を上げます！",
+          "rel_start": 15.23,
+          "rel_end": 23.07
+        },
+        {
+          "speaker": "Keita (Japanese)",
+          "expression": "cheerful",
+          "text": "甘いサトウキビと色鮮やかなコーラムに包まれるお祭り。みなさん、素敵なポンガルをお過ごしください！",
+          "rel_start": 23.28,
+          "rel_end": 30.0
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "code": "ko",
+      "name": "Korean (한국어)",
+      "badge": "Global",
+      "voices": [
+        "ko-KR-SunHiNeural",
+        "ko-KR-InJoonNeural"
+      ],
+      "start_sec": 469.47,
+      "end_sec": 499.47,
+      "duration_sec": 30.0,
+      "raw_duration_sec": 27.51,
+      "tempo_applied": 0.917,
+      "turns": [
+        {
+          "speaker": "SunHi (Korean)",
+          "expression": "cheerful",
+          "text": "안녕하세요! 오늘은 남인도 타밀의 따뜻한 추수 감사 축제, 퐁갈을 소개해 드립니다.",
+          "rel_start": 0.0,
+          "rel_end": 6.95
+        },
+        {
+          "speaker": "InJoon (Korean)",
+          "expression": "storyteller",
+          "text": "나흘간 이어지는 이 축제는 태양과 자연, 그리고 농부들께 감사의 마음을 전하는 날이에요.",
+          "rel_start": 7.16,
+          "rel_end": 14.73
+        },
+        {
+          "speaker": "SunHi (Korean)",
+          "expression": "excited",
+          "text": "질그릇에서 우유와 쌀, 야자설탕이 끓어 넘칠 때 온 가족이 함께 퐁갈로 퐁갈을 외치는 순간이 감동적이에요!",
+          "rel_start": 14.94,
+          "rel_end": 21.88
+        },
+        {
+          "speaker": "InJoon (Korean)",
+          "expression": "cheerful",
+          "text": "달콤한 사탕수수와 알록달록한 콜람, 가족의 웃음이 가득한 축제! 모두 행복한 퐁갈 되세요!",
+          "rel_start": 22.1,
+          "rel_end": 30.0
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "code": "ar",
+      "name": "Arabic (العربية)",
+      "badge": "Global",
+      "voices": [
+        "ar-SA-ZariyahNeural",
+        "ar-SA-HamedNeural"
+      ],
+      "start_sec": 500.55,
+      "end_sec": 530.69,
+      "duration_sec": 30.14,
+      "raw_duration_sec": 30.14,
+      "tempo_applied": 1.0,
+      "turns": [
+        {
+          "speaker": "Zariyah (Arabic)",
+          "expression": "cheerful",
+          "text": "مرحباً بكم! نحتفل اليوم في بودكاستنا بمهرجان بونغال، عيد الحصاد التاميلي المبهج في جنوب الهند.",
+          "rel_start": 0.0,
+          "rel_end": 8.06
+        },
+        {
+          "speaker": "Hamed (Arabic)",
+          "expression": "storyteller",
+          "text": "يمتد المهرجان لأربعة أيام تشكر فيها العائلات الشمس والطبيعة والمزارعين على موسم حصاد وفير.",
+          "rel_start": 8.26,
+          "rel_end": 16.44
+        },
+        {
+          "speaker": "Zariyah (Arabic)",
+          "expression": "excited",
+          "text": "وعندما يفيض الأرز بالحليب والسكر من القدر الفخاري، يهتف الجميع بفرح: بونغالو بونغال!",
+          "rel_start": 16.64,
+          "rel_end": 22.78
+        },
+        {
+          "speaker": "Hamed (Arabic)",
+          "expression": "cheerful",
+          "text": "مع قصب السكر الحلو ورسوم الكولام الملونة ودفء العائلة، نتمنى لكم جميعاً بونغال سعيداً ومباركاً!",
+          "rel_start": 22.98,
+          "rel_end": 30.14
+        }
+      ]
+    }
+  ]
+}

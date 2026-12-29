@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "vo_tamil",
+    "group": "Native Voiceover",
+    "title": "Tamil (தமிழ்)",
+    "voice": "ta-IN-ValluvarNeural",
+    "expression": "storyteller",
+    "text": "வணக்கம்! ஏஜென்ட் வாய்ஸ் உங்களை அன்புடன் வரவேற்கிறது. தெளிவான தமிழ் உச்சரிப்புடன் பேசலாம்.",
+    "duration": 8.59,
+    "path": "/home/antigravity/voice-guy/samples/vo_tamil.mp3"
+  },
+  {
+    "slug": "vo_hindi",
+    "group": "Native Voiceover",
+    "title": "Hindi (हिन्दी)",
+    "voice": "hi-IN-SwaraNeural",
+    "expression": "cheerful",
+    "text": "नमस्ते! एजेंट वॉयस में आपका स्वागत है। अब हर भारतीय भाषा में जीवंत आवाज़ बिल्कुल मुफ़्त है।",
+    "duration": 9.07,
+    "path": "/home/antigravity/voice-guy/samples/vo_hindi.mp3"
+  },
+  {
+    "slug": "vo_telugu",
+    "group": "Native Voiceover",
+    "title": "Telugu (తెలుగు)",
+    "voice": "te-IN-MohanNeural",
+    "expression": "storyteller",
+    "text": "నమస్కారం! ఏజెంట్ వాయిస్‌కు స్వాగతం. స్పష్టమైన తెలుగు ఉచ్చారణతో మీ కథలను వినిపించండి.",
+    "duration": 8.88,
+    "path": "/home/antigravity/voice-guy/samples/vo_telugu.mp3"
+  },
+  {
+    "slug": "vo_kannada",
+    "group": "Native Voiceover",
+    "title": "Kannada (ಕನ್ನಡ)",
+    "voice": "kn-IN-SapnaNeural",
+    "expression": "cheerful",
+    "text": "ನಮಸ್ಕಾರ! ಏಜೆಂಟ್ ವಾಯ್ಸ್‌ಗೆ ಸ್ವಾಗತ. ನಿಮ್ಮ ಧ್ವನಿಗೆ ಈಗ ಹೊಸ ಜೀವ ಬಂದಿದೆ.",
+    "duration": 7.01,
+    "path": "/home/antigravity/voice-guy/samples/vo_kannada.mp3"
+  },
+  {
+    "slug": "vo_malayalam",
+    "group": "Native Voiceover",
+    "title": "Malayalam (മലയാളം)",
+    "voice": "ml-IN-MidhunNeural",
+    "expression": "calm",
+    "text": "നമസ്കാരം! ഏജന്റ് വോയ്സിലേക്ക് സ്വാഗതം. വ്യക്തമായ മലയാളം ഉച്ചാരണം ആസ്വദിക്കൂ.",
+    "duration": 8.4,
+    "path": "/home/antigravity/voice-guy/samples/vo_malayalam.mp3"
+  },
+  {
+    "slug": "vo_marathi",
+    "group": "Native Voiceover",
+    "title": "Marathi (मराठी)",
+    "voice": "mr-IN-AarohiNeural",
+    "expression": "cheerful",
+    "text": "नमस्कार! एजंट व्हॉइसमध्ये तुमचे स्वागत आहे. आज आपण सुंदर आवाज तयार करूया.",
+    "duration": 7.85,
+    "path": "/home/antigravity/voice-guy/samples/vo_marathi.mp3"
+  },
+  {
+    "slug": "vo_bengali",
+    "group": "Native Voiceover",
+    "title": "Bengali (বাংলা)",
+    "voice": "bn-IN-BashkarNeural",
+    "expression": "storyteller",
+    "text": "নমস্কার! এজেন্ট ভয়েসে আপনাকে স্বাগতম। স্পষ্ট বাংলা উচ্চারণে আপনার গল্প বলুন।",
+    "duration": 8.86,
+    "path": "/home/antigravity/voice-guy/samples/vo_bengali.mp3"
+  },
+  {
+    "slug": "vo_gujarati",
+    "group": "Native Voiceover",
+    "title": "Gujarati (ગુજરાતી)",
+    "voice": "gu-IN-DhwaniNeural",
+    "expression": "cheerful",
+    "text": "નમસ્તે! એજન્ટ વોઇસમાં તમારું સ્વાગત છે. ચાલો આજે સુંદર અવાજ બનાવીએ.",
+    "duration": 10.73,
+    "path": "/home/antigravity/voice-guy/samples/vo_gujarati.mp3"
+  },
+  {
+    "slug": "vo_urdu",
+    "group": "Native Voiceover",
+    "title": "Urdu (اردو)",
+    "voice": "ur-IN-SalmanNeural",
+    "expression": "storyteller",
+    "text": "السلام علیکم! ایجنٹ وائس میں خوش آمدید۔ یہ آپ کی آواز کو نیا رنگ دیتا ہے۔",
+    "duration": 9.14,
+    "path": "/home/antigravity/voice-guy/samples/vo_urdu.mp3"
+  },
+  {
+    "slug": "vo_indian_en",
+    "group": "Native Voiceover",
+    "title": "Indian English (Expressive)",
+    "voice": "en-IN-NeerjaExpressiveNeural",
+    "expression": "cheerful",
+    "text": "Hello India! Welcome to Voice Guy — natural pronunciation and expressive voiceovers, completely free.",
+    "duration": 8.11,
+    "path": "/home/antigravity/voice-guy/samples/vo_indian_en.mp3"
+  },
+  {
+    "slug": "expr_dramatic",
+    "group": "Expression Showcase",
+    "title": "Dramatic Trailer",
+    "voice": "en-IN-NeerjaExpressiveNeural",
+    "expression": "dramatic",
+    "text": "This single moment changes everything we thought possible with voice intelligence!",
+    "duration": 6.7,
+    "path": "/home/antigravity/voice-guy/samples/expr_dramatic.mp3"
+  },
+  {
+    "slug": "expr_cheerful",
+    "group": "Expression Showcase",
+    "title": "Cheerful & Bright",
+    "voice": "en-IN-NeerjaExpressiveNeural",
+    "expression": "cheerful",
+    "text": "This single moment changes everything we thought possible with voice intelligence!",
+    "duration": 5.3,
+    "path": "/home/antigravity/voice-guy/samples/expr_cheerful.mp3"
+  },
+  {
+    "slug": "expr_excited",
+    "group": "Expression Showcase",
+    "title": "Excited High-Energy",
+    "voice": "en-IN-NeerjaExpressiveNeural",
+    "expression": "excited",
+    "text": "This single moment changes everything we thought possible with voice intelligence!",
+    "duration": 4.99,
+    "path": "/home/antigravity/voice-guy/samples/expr_excited.mp3"
+  },
+  {
+    "slug": "expr_whisper",
+    "group": "Expression Showcase",
+    "title": "Intimate Whisper",
+    "voice": "en-IN-NeerjaExpressiveNeural",
+    "expression": "whisper",
+    "text": "This single moment changes everything we thought possible with voice intelligence!",
+    "duration": 6.7,
+    "path": "/home/antigravity/voice-guy/samples/expr_whisper.mp3"
+  },
+  {
+    "slug": "clone_reference_original",
+    "group": "Voice Cloning (Multilingual)",
+    "title": "Original Reference Sample (Input)",
+    "voice": "en-IN-PrabhatNeural",
+    "expression": "neutral",
+    "text": "Good evening. This is the original reference speaker sample used for instant voice cloning in Voice Guy.",
+    "duration": 9.14,
+    "path": "/home/antigravity/voice-guy/samples/clone_reference_original.mp3"
+  },
+  {
+    "slug": "clone_tamil",
+    "group": "Voice Cloning (Multilingual)",
+    "title": "Cloned Voice → Native Tamil",
+    "voice": "cloned → ta-IN-ValluvarNeural",
+    "expression": "cheerful",
+    "text": "வணக்கம்! இது என் குளோன் செய்யப்பட்ட குரல். தமிழில் தெளிவாகப் பேசுகிறேன்.",
+    "duration": 5.78,
+    "path": "/home/antigravity/voice-guy/samples/clone_tamil.mp3"
+  },
+  {
+    "slug": "clone_hindi",
+    "group": "Voice Cloning (Multilingual)",
+    "title": "Cloned Voice → Native Hindi",
+    "voice": "cloned → hi-IN-MadhurNeural",
+    "expression": "storyteller",
+    "text": "नमस्ते! यह मेरी क्लोन की हुई आवाज़ है जो बिल्कुल स्पष्ट हिंदी बोल रही है।",
+    "duration": 7.78,
+    "path": "/home/antigravity/voice-guy/samples/clone_hindi.mp3"
+  },
+  {
+    "slug": "clone_english_dramatic",
+    "group": "Voice Cloning (Multilingual)",
+    "title": "Cloned Voice → Dramatic English",
+    "voice": "cloned → en-US-BrianMultilingualNeural",
+    "expression": "dramatic",
+    "text": "In a world without boundaries, your voice speaks every language with emotion.",
+    "duration": 5.47,
+    "path": "/home/antigravity/voice-guy/samples/clone_english_dramatic.mp3"
+  }
+]

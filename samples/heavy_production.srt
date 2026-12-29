@@ -1,0 +1,23 @@
+1
+00:00:01,000 --> 00:00:09,858
+[Narrator (EN Dramatic+Whisper)] [dramatic] Across mountains, oceans, and a billion living stories... [/dramatic] [pause 0.5s] [whisper] listen closely. [/whisper]
+
+2
+00:00:10,308 --> 00:00:16,956
+[Pallavi (Tamil Native)] வணக்கம்! ஒவ்வொரு மொழிக்கும் ஒரு தனி இசை உண்டு. தமிழ் அதன் உயிரும் உணர்வும்.
+
+3
+00:00:17,356 --> 00:00:25,422
+[Cloned Narrator (Native Hindi)] नमस्ते भारत! अब आपकी अपनी आवाज़ हर भाषा और हर भावना में गूँज सकती है।
+
+4
+00:00:25,822 --> 00:00:33,934
+[Mohan (Telugu Native)] నమస్కారం! కథ చెప్పే కళకు సరిహద్దులు లేవు. మన గొంతు ప్రపంచమంతా వినిపిస్తుంది.
+
+5
+00:00:34,284 --> 00:00:41,220
+[Sapna (Kannada Native)] ನಮಸ್ಕಾರ! ಧ್ವನಿಯ ಭಾವನೆ ಮತ್ತು ಸ್ಪಷ್ಟತೆ ಒಟ್ಟಿಗೆ ಸೇರಿದಾಗ ಅದು ನಿಜವಾದ ಸಿನಿಮಾ ಆಗುತ್ತದೆ.
+
+6
+00:00:41,670 --> 00:00:49,510
+[Cloned Narrator (EN Climax + Acting Tags)] [sighs] One open voice agent. Every native language. Zero limits. [pause 0.45s] [excited] Welcome to VOICE GUY! [/excited]

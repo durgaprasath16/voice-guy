@@ -1,0 +1,271 @@
+1
+00:00:00,800 --> 00:00:07,780
+[[Tamil (தமிழ்)] Host A (Pallavi)] அனைவருக்கும் இனிய பொங்கல் நல்வாழ்த்துக்கள்! இன்று தமிழர்களின் அறுவடைத் திருநாளான பொங்கலைக் கொண்டாடுகிறோம்.
+
+2
+00:00:07,990 --> 00:00:16,290
+[[Tamil (தமிழ்)] Host B (Valluvar)] ஆமாம்! போகியில் புதிய தொடக்கம், தை முதல் நாளில் சூரிய பகவானுக்கும் உழவர்களுக்கும் நன்றி சொல்கிறோம்.
+
+3
+00:00:16,500 --> 00:00:23,410
+[[Tamil (தமிழ்)] Host A (Pallavi)] புதிய மண் பானையில் பச்சரிசியும் வெல்லமும் பொங்கும்போது, குடும்பமே பொங்கலோ பொங்கல் என ஆர்ப்பரிப்பது மறக்க முடியாதது!
+
+4
+00:00:23,620 --> 00:00:30,780
+[[Tamil (தமிழ்)] Host B (Valluvar)] மாட்டுப் பொங்கல், காணும் பொங்கல், இனிப்பு கரும்புடன் மகிழ்ச்சி பொங்கட்டும்! இனிய பொங்கல் வாழ்த்துக்கள்!
+
+5
+00:00:31,880 --> 00:00:39,450
+[[Tanglish (தமிழ் + English)] RJ Pallavi (Tanglish)] வணக்கம் மக்களே! Welcome to our Pongal special podcast! இன்னைக்கு festival vibe உண்மையிலேயே next level, இல்லையா?
+
+6
+00:00:39,620 --> 00:00:47,490
+[[Tanglish (தமிழ் + English)] RJ Valluvar (Tanglish)] ஆமாங்க, totally! வாசல்ல colorful கோலம், fresh கரும்பு, அப்புறம் மண் பானையில சர்க்கரைப் பொங்கல் பொங்கும்போது, பொங்கலோ பொங்கல்!
+
+7
+00:00:47,660 --> 00:00:55,720
+[[Tanglish (தமிழ் + English)] RJ Pallavi (Tanglish)] Bhogi-ல ஆரம்பிச்சு Thai Pongal, Mattu Pongal, Kaanum Pongal வரைக்கும், இது farmers-க்கும் nature-க்கும் நன்றி சொல்ற pure gratitude festival!
+
+8
+00:00:55,890 --> 00:01:01,880
+[[Tanglish (தமிழ் + English)] RJ Valluvar (Tanglish)] Hot சர்க்கரைப் பொங்கல், family time, non-stop happiness. எல்லாருக்கும் super joyful Happy Pongal!
+
+9
+00:01:02,960 --> 00:01:09,310
+[[Indian English] Ananya (EN-IN)] Welcome to our festive podcast celebrating Pongal, Tamil Nadu's vibrant four-day harvest festival of gratitude!
+
+10
+00:01:09,510 --> 00:01:18,780
+[[Indian English] Prabhat (EN-IN)] It begins with Bhogi bonfires, followed by Thai Pongal, honouring the Sun God, nature, and our hardworking farmers.
+
+11
+00:01:18,980 --> 00:01:26,880
+[[Indian English] Ananya (EN-IN)] When sweet rice and jaggery boil over a terracotta pot, everyone cheers Pongalo Pongal! It symbolizes overflowing abundance.
+
+12
+00:01:27,080 --> 00:01:33,860
+[[Indian English] Prabhat (EN-IN)] With Mattu Pongal, Kaanum Pongal, colorful kolams, and fresh sugarcane, we wish you a very Happy Pongal!
+
+13
+00:01:34,940 --> 00:01:42,490
+[[Hindi (हिन्दी)] Swara (Hindi)] नमस्ते दोस्तों! आज के पॉडकास्ट में हम तमिलनाडु के प्यारे फसल उत्सव, पोंगल का जश्न मना रहे हैं!
+
+14
+00:01:42,690 --> 00:01:51,260
+[[Hindi (हिन्दी)] Madhur (Hindi)] जी हाँ! भोगी से शुरू होने वाले इस त्योहार में सूर्य देव और किसानों का दिल से आभार माना जाता है।
+
+15
+00:01:51,460 --> 00:01:57,850
+[[Hindi (हिन्दी)] Swara (Hindi)] मिट्टी के नए बर्तन में दूध, चावल और गुड़ उबलने पर पूरा परिवार खुशी से बोलता है, पोंगलो पोंगल!
+
+16
+00:01:58,050 --> 00:02:04,570
+[[Hindi (हिन्दी)] Madhur (Hindi)] मीठे गन्ने, रंगोली और मट्टू व कानुम पोंगल के संग, आप सभी को पोंगल की ढेर सारी शुभकामनाएँ!
+
+17
+00:02:06,020 --> 00:02:12,800
+[[Telugu (తెలుగు)] Shruti (Telugu)] నమస్కారం! ఈ రోజు మన ప్రత్యేక పాడ్‌కాస్ట్‌లో తమిళ పంటల పండుగ పొంగల్ విశేషాలు తెలుసుకుందాం.
+
+18
+00:02:13,010 --> 00:02:22,470
+[[Telugu (తెలుగు)] Mohan (Telugu)] అవును! భోగి మంటలతో మొదలై, థాయ్ పొంగల్ రోజున సూర్య భగవానుడికి మరియు రైతులకు కృతజ్ఞతలు తెలుపుతారు.
+
+19
+00:02:22,690 --> 00:02:28,720
+[[Telugu (తెలుగు)] Shruti (Telugu)] కొత్త మట్టి కుండలో పాలు, బియ్యం, బెల్లం పొంగేటప్పుడు అందరూ పొంగలో పొంగల్ అని నినదించడం అద్భుతం!
+
+20
+00:02:28,930 --> 00:02:36,010
+[[Telugu (తెలుగు)] Mohan (Telugu)] రంగురంగుల ముగ్గులు, తియ్యని చెరకుతో ప్రతి ఇల్లు కళకళలాడాలి. మీ అందరికీ పొంగల్ శుభాకాంక్షలు!
+
+21
+00:02:37,100 --> 00:02:43,870
+[[Kannada (ಕನ್ನಡ)] Sapna (Kannada)] ನಮಸ್ಕಾರ ಸ್ನೇಹಿತರೆ! ಇಂದಿನ ಪಾಡ್‌ಕಾస్ట్‌ನಲ್ಲಿ ತಮಿಳುನಾಡಿನ ಸುಗ್ಗಿ ಹಬ್ಬವಾದ ಪೊಂಗಲ್ ಬಗ್ಗೆ ಮಾತನಾಡೋಣ.
+
+22
+00:02:44,090 --> 00:02:52,570
+[[Kannada (ಕನ್ನಡ)] Gagan (Kannada)] ಹೌದು! ಭೋಗಿಯಿಂದ ಶುರುವಾಗುವ ಈ ಹಬ್ಬದಲ್ಲಿ ಸೂರ್ಯ ದೇವರಿಗೆ, ಪ್ರಕೃತಿಗೆ ಮತ್ತು ರೈತರಿಗೆ ಧನ್ಯವಾದ ಸಲ್ಲಿಸುತ್ತಾರೆ.
+
+23
+00:02:52,790 --> 00:02:58,920
+[[Kannada (ಕನ್ನಡ)] Sapna (Kannada)] ಹೊಸ ಮಣ್ಣಿನ ಮಡಕೆಯಲ್ಲಿ ಹಾಲು, ಅಕ್ಕಿ, ಬೆಲ್ಲ ಉಕ್ಕಿ ಬರುವಾಗ ಎಲ್ಲರೂ ಪೊಂಗಲೋ ಪೊಂಗಲ್ ಎಂದು ಕೂಗುವುದು ಎಷ್ಟು ಸೊಗಸು!
+
+24
+00:02:59,140 --> 00:03:06,090
+[[Kannada (ಕನ್ನಡ)] Gagan (Kannada)] ಸಿಹಿ ಕಬ್ಬು, ರಂಗೋಲಿ, ಮಟ್ಟು ಹಾಗೂ ಕಾಣುಮ್ ಪೊಂಗಲ್ ಸಂಭ್ರಮ ಸಮೃದ್ಧಿ ತರಲಿ. ಎಲ್ಲರಿಗೂ ಪೊಂಗಲ್ ಶುಭಾಶಯಗಳು!
+
+25
+00:03:08,180 --> 00:03:15,870
+[[Malayalam (മലയാളം)] Sobhana (Malayalam)] നമസ്കാരം കൂട്ടുകാരെ! ഇന്നത്തെ നമ്മുടെ പ്രത്യേക പോഡ്‌കാസ്റ്റിൽ തമിഴ്നാടിന്റെ പ്രിയപ്പെട്ട വിളവെടുപ്പ് ഉത്സവമായ പൊങ്കലിനെക്കുറിച്ചാണ് സംസാരിക്കുന്നത്.
+
+26
+00:03:16,090 --> 00:03:24,110
+[[Malayalam (മലയാളം)] Midhun (Malayalam)] അതെ! ഭോഗി ആഘോഷത്തോടെ തുടങ്ങുന്ന ഈ നാലു ദിവസത്തെ ഉത്സവത്തിൽ സൂര്യഭഗവാനും കർഷകർക്കും പ്രകൃതിക്കും നന്ദി അർപ്പിക്കുന്നു.
+
+27
+00:03:24,330 --> 00:03:30,740
+[[Malayalam (മലയാളം)] Sobhana (Malayalam)] പുതിയ മൺകലത്തിൽ പാലും പച്ചരിയും ശർക്കരയും തിളച്ചു തൂവുമ്പോൾ എല്ലാവരും ചേർന്ന് പൊങ്കലോ പൊങ്കൽ എന്ന് ആർത്തുവിളിക്കുന്നത് കാണാൻ എന്ത് ഭംഗിയാണ്!
+
+28
+00:03:30,960 --> 00:03:38,550
+[[Malayalam (മലയാളം)] Midhun (Malayalam)] മധുരമുള്ള കരിമ്പും വർണ്ണക്കോളങ്ങളും മാട്ടുപ്പൊങ്കലും കാണുംപൊങ്കലും എല്ലാവർക്കും ഐശ്വര്യം കൊണ്ടുവരട്ടെ. ഏവർക്കും ഹൃദയം നിറഞ്ഞ പൊങ്കൽ ആശംസകൾ!
+
+29
+00:03:39,630 --> 00:03:47,050
+[[Marathi (मराठी)] Aarohi (Marathi)] नमस्कार! आजच्या खास पॉडकास्टमध्ये आपण तमिळनाडूतील सुगीच्या सणाबद्दल, पोंगलद्दल बोलणार आहोत.
+
+30
+00:03:47,250 --> 00:03:56,280
+[[Marathi (मराठी)] Manohar (Marathi)] होय! भोगीपासून सुरू होणाऱ्या या सणात सूर्यदेव, निसर्ग आणि शेतकऱ्यांचे मनःपूर्वक आभार मानले जातात.
+
+31
+00:03:56,480 --> 00:04:02,840
+[[Marathi (मराठी)] Aarohi (Marathi)] मातीच्या भांड्यात दूध, तांदूळ आणि गूळ उकळताना सगळे आनंदाने पोंगलो पोंगल असा जयघोष करतात!
+
+32
+00:04:03,040 --> 00:04:08,720
+[[Marathi (मराठी)] Manohar (Marathi)] सुंदर रांगोळी, गोड ऊस आणि कौटुंबिक आनंदासह सर्वांना पोंगलच्या हार्दिक शुभेच्छा!
+
+33
+00:04:10,710 --> 00:04:18,500
+[[Bengali (বাংলা)] Tanishaa (Bengali)] নমস্কার বন্ধুরা! আজকের বিশেষ পডকাস্টে আমরা উদযাপন করছি তামিলনাড়ুর ফসল কাটার উৎসব, পোঙ্গল!
+
+34
+00:04:18,720 --> 00:04:27,180
+[[Bengali (বাংলা)] Bashkar (Bengali)] ঠিক বলেছেন! ভোগী দিয়ে শুরু হয়ে থাই পোঙ্গলে সূর্যদেব, প্রকৃতি আর কৃষকদের কৃতজ্ঞতা জানানো হয়।
+
+35
+00:04:27,400 --> 00:04:33,440
+[[Bengali (বাংলা)] Tanishaa (Bengali)] নতুন মাটির হাঁড়িতে দুধ, চাল আর গুড় উথলে উঠলে সবাই আনন্দে ধ্বনি তোলে, পোঙ্গলো পোঙ্গল!
+
+36
+00:04:33,650 --> 00:04:40,700
+[[Bengali (বাংলা)] Bashkar (Bengali)] রঙিন আলপনা, মিষ্টি আখ আর পরিবারের ভালোবাসায় জীবন ভরে উঠুক। সবাইকে জানাই শুভ পোঙ্গল!
+
+37
+00:04:41,790 --> 00:04:49,670
+[[Gujarati (ગુજરાતી)] Dhwani (Gujarati)] નમસ્તે મિત્રો! આજના પોડકાસ્ટમાં આપણે તમિલનાડુના ભવ્ય લણણીના તહેવાર, પોંગલ વિશે વાત કરીશું.
+
+38
+00:04:49,870 --> 00:04:59,030
+[[Gujarati (ગુજરાતી)] Niranjan (Gujarati)] બિલકુલ! ભોગીથી શરૂ થતા આ ઉત્સવમાં સૂર્યદેવ, પ્રકૃતિ અને ખેડૂતોનો હૃદયપૂર્વક આભાર મનાય છે.
+
+39
+00:04:59,230 --> 00:05:05,530
+[[Gujarati (ગુજરાતી)] Dhwani (Gujarati)] માટીના ઘડામાં દૂધ, ચોખા અને ગોળ ઉભરાય ત્યારે સૌ ખુશીથી બોલી ઉઠે છે, પોંગલો પોંગલ!
+
+40
+00:05:05,730 --> 00:05:11,530
+[[Gujarati (ગુજરાતી)] Niranjan (Gujarati)] રંગોળી, મીઠી શેરડી અને પરિવારની ખુશીઓ સાથે સૌને પોંગલની હાર્દિક શુભેચ્છાઓ!
+
+41
+00:05:12,870 --> 00:05:20,440
+[[Urdu (اردو)] Gul (Urdu)] السلام علیکم دوستو! آج کے پوڈکاسٹ میں ہم تمل ناڈو کے خوبصورت فصلی تہوار، پونگل کا ذکر کر رہے ہیں۔
+
+42
+00:05:20,640 --> 00:05:28,720
+[[Urdu (اردو)] Salman (Urdu)] جی ہاں! بھوگی سے شروع ہونے والے اس تہوار میں سورج، قدرت اور کسانوں کا شکریہ ادا کیا جاتا ہے۔
+
+43
+00:05:28,920 --> 00:05:34,990
+[[Urdu (اردو)] Gul (Urdu)] مٹی کی ہانڈی میں دودھ، چاول اور گڑ ابل کر باہر آئیں تو پورا خاندان پکارتا ہے، پونگلو پونگل!
+
+44
+00:05:35,190 --> 00:05:42,120
+[[Urdu (اردو)] Salman (Urdu)] میٹھے گنے، رنگین کولم اور اپنوں کی محبت سے بھرا یہ تہوار مبارک ہو۔ آپ سب کو پونگل مبارک!
+
+45
+00:05:43,950 --> 00:05:51,020
+[[Spanish (Español)] Dalia (Spanish)] ¡Hola a todos! Bienvenidos a nuestro pódcast especial sobre Pongal, el vibrante festival tamil de la cosecha en el sur de la India.
+
+46
+00:05:51,230 --> 00:06:00,220
+[[Spanish (Español)] Alvaro (Spanish)] Durante cuatro días maravillosos, desde Bhogi hasta Kaanum Pongal, las familias agradecen al sol, a la naturaleza y a los agricultores por una cosecha abundante.
+
+47
+00:06:00,430 --> 00:06:07,990
+[[Spanish (Español)] Dalia (Spanish)] Cuando el arroz con leche y panela hierve y se desborda de la olla de barro, todos celebran gritando: ¡Pongalo Pongal! Es un símbolo hermoso de prosperidad.
+
+48
+00:06:08,200 --> 00:06:13,950
+[[Spanish (Español)] Alvaro (Spanish)] Con caña de azúcar fresca, diseños coloridos de kolam y alegría en familia, les deseamos a todos un muy feliz Pongal!
+
+49
+00:06:15,030 --> 00:06:22,420
+[[French (Français)] Denise (French)] Bonjour à tous ! Bienvenue dans notre podcast dédié à Pongal, la magnifique fête tamoule des moissons célébrée dans le sud de l'Inde.
+
+50
+00:06:22,640 --> 00:06:31,620
+[[French (Français)] Henri (French)] Pendant quatre jours lumineux, de Bhogi à Kaanum Pongal, les familles remercient le soleil, la terre nourricière et les agriculteurs pour leur récolte généreuse.
+
+51
+00:06:31,840 --> 00:06:39,630
+[[French (Français)] Denise (French)] Lorsque le riz au lait sucré déborde du pot en terre cuite, toute la maison s'écrie avec joie : Pongalo Pongal ! Un instant plein de chaleur et d'abondance.
+
+52
+00:06:39,850 --> 00:06:45,640
+[[French (Français)] Henri (French)] Entre canne à sucre fraîche, kolams colorés et retrouvailles familiales, nous vous souhaitons à toutes et à tous un merveilleux Pongal !
+
+53
+00:06:46,720 --> 00:06:53,830
+[[German (Deutsch)] Katja (German)] Hallo und herzlich willkommen zu unserem Podcast über Pongal, das strahlende tamilische Erntedankfest in Südindien!
+
+54
+00:06:54,050 --> 00:07:01,910
+[[German (Deutsch)] Conrad (German)] Vier Tage lang feiern Familien von Bhogi bis Kaanum Pongal und danken der Sonne, der Natur und den Bauern für eine reiche Ernte.
+
+55
+00:07:02,130 --> 00:07:10,790
+[[German (Deutsch)] Katja (German)] Wenn der süße Milchreis im traditionellen Tontopf überkocht, jubeln alle voller Freude: Pongalo Pongal! Das steht für Glück und Überfluss.
+
+56
+00:07:11,010 --> 00:07:17,310
+[[German (Deutsch)] Conrad (German)] Mit frischem Zuckerrohr, farbenfrohen Kolam-Mustern und herzlicher Gemeinschaft wünschen wir euch allen ein wunderbares Pongal-Fest!
+
+57
+00:07:18,390 --> 00:07:25,790
+[[Japanese (日本語)] Nanami (Japanese)] みなさんこんにちは！今日は南インド・タミルの美しい収穫祭、ポンガルをご紹介します。
+
+58
+00:07:26,000 --> 00:07:33,420
+[[Japanese (日本語)] Keita (Japanese)] 四日間のお祭りでは、太陽と自然の恵み、そして農家の方々へ心から感謝を捧げます。
+
+59
+00:07:33,620 --> 00:07:41,460
+[[Japanese (日本語)] Nanami (Japanese)] 新しい土鍋でお米とミルク、黒糖がふきこぼれる瞬間、みんなで「ポンガロ・ポンガル！」と歓声を上げます！
+
+60
+00:07:41,670 --> 00:07:48,390
+[[Japanese (日本語)] Keita (Japanese)] 甘いサトウキビと色鮮やかなコーラムに包まれるお祭り。みなさん、素敵なポンガルをお過ごしください！
+
+61
+00:07:49,470 --> 00:07:56,420
+[[Korean (한국어)] SunHi (Korean)] 안녕하세요! 오늘은 남인도 타밀의 따뜻한 추수 감사 축제, 퐁갈을 소개해 드립니다.
+
+62
+00:07:56,630 --> 00:08:04,200
+[[Korean (한국어)] InJoon (Korean)] 나흘간 이어지는 이 축제는 태양과 자연, 그리고 농부들께 감사의 마음을 전하는 날이에요.
+
+63
+00:08:04,410 --> 00:08:11,350
+[[Korean (한국어)] SunHi (Korean)] 질그릇에서 우유와 쌀, 야자설탕이 끓어 넘칠 때 온 가족이 함께 퐁갈로 퐁갈을 외치는 순간이 감동적이에요!
+
+64
+00:08:11,570 --> 00:08:19,470
+[[Korean (한국어)] InJoon (Korean)] 달콤한 사탕수수와 알록달록한 콜람, 가족의 웃음이 가득한 축제! 모두 행복한 퐁갈 되세요!
+
+65
+00:08:20,550 --> 00:08:28,610
+[[Arabic (العربية)] Zariyah (Arabic)] مرحباً بكم! نحتفل اليوم في بودكاستنا بمهرجان بونغال، عيد الحصاد التاميلي المبهج في جنوب الهند.
+
+66
+00:08:28,810 --> 00:08:36,990
+[[Arabic (العربية)] Hamed (Arabic)] يمتد المهرجان لأربعة أيام تشكر فيها العائلات الشمس والطبيعة والمزارعين على موسم حصاد وفير.
+
+67
+00:08:37,190 --> 00:08:43,330
+[[Arabic (العربية)] Zariyah (Arabic)] وعندما يفيض الأرز بالحليب والسكر من القدر الفخاري، يهتف الجميع بفرح: بونغالو بونغال!
+
+68
+00:08:43,530 --> 00:08:50,690
+[[Arabic (العربية)] Hamed (Arabic)] مع قصب السكر الحلو ورسوم الكولام الملونة ودفء العائلة، نتمنى لكم جميعاً بونغال سعيداً ومباركاً!

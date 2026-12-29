@@ -1,0 +1,368 @@
+{
+  "title": "VOICE GUY — Cinema SFX, Studio BGM & Always-On Self-Tuning Loop Showcase",
+  "subtitle": "Physical-Modeling 44.1 kHz Stereo SFX + 8-Mood Vocal-Pocket BGM + Autonomous 0–100 Critic & Auto-Optimizer Loop",
+  "elapsed_sec": 19.77,
+  "sfx": [
+    {
+      "slug": "sfx_pongal_temple",
+      "title": "Pongal Temple Dawn — Conch Shell + Bronze Temple Bell + Boiling Clay Pot + Fireworks",
+      "prompt": "conch horn and bronze temple bell followed by boiling pongal pot then celebration fireworks",
+      "filename": "sfx_pongal_temple.mp3",
+      "duration_sec": 9.0,
+      "layers": [
+        "temple-bell",
+        "conch-horn",
+        "boiling-pot",
+        "fireworks"
+      ],
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.2,
+      "true_peak_dbtp": -3.1,
+      "stereo_width": 0.898,
+      "phase_correlation": 0.107,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.2,
+          "true_peak_dbtp": -3.1,
+          "stereo": {
+            "phase_correlation": 0.107,
+            "stereo_width_ratio": 0.898
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "sfx_hollywood_trailer",
+      "title": "Hollywood Action Trailer — Tension Riser → Cinematic Anvil Hit → Deep Cinema Braam",
+      "prompt": "tension riser followed by cinematic trailer hit then deep epic braam drone",
+      "filename": "sfx_hollywood_trailer.mp3",
+      "duration_sec": 7.5,
+      "layers": [
+        "riser",
+        "cinematic-hit",
+        "cinematic-drone"
+      ],
+      "quality_score": 95.0,
+      "iterations_run": 1,
+      "lufs": -16.3,
+      "true_peak_dbtp": -2.1,
+      "stereo_width": 0.68,
+      "phase_correlation": 0.367,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 95.0,
+          "issues": [
+            "muffled_highs"
+          ],
+          "lufs": -16.3,
+          "true_peak_dbtp": -2.1,
+          "stereo": {
+            "phase_correlation": 0.367,
+            "stereo_width_ratio": 0.68
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "sfx_haunted_cave",
+      "title": "Atmospheric Horror Foley — Creaking Wooden Door → Cavern Water Drops → Footsteps",
+      "prompt": "wooden door creak in hall followed by cave water drops then footsteps",
+      "filename": "sfx_haunted_cave.mp3",
+      "duration_sec": 8.0,
+      "layers": [
+        "door-creak",
+        "water-drop",
+        "footsteps"
+      ],
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.4,
+      "true_peak_dbtp": -1.9,
+      "stereo_width": 0.549,
+      "phase_correlation": 0.539,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.4,
+          "true_peak_dbtp": -1.9,
+          "stereo": {
+            "phase_correlation": 0.539,
+            "stereo_width_ratio": 0.549
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "sfx_doppler_flyby",
+      "title": "High-Speed Doppler Flyby — Physical Pitch-Shifted Jet / Race Car Stereo Pass",
+      "prompt": "high speed speeding race car doppler flyby pass",
+      "filename": "sfx_doppler_flyby.mp3",
+      "duration_sec": 5.0,
+      "layers": [
+        "doppler-flyby"
+      ],
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.8,
+      "true_peak_dbtp": -6.0,
+      "stereo_width": 0.268,
+      "phase_correlation": 0.866,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.8,
+          "true_peak_dbtp": -6.0,
+          "stereo": {
+            "phase_correlation": 0.866,
+            "stereo_width_ratio": 0.268
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "sfx_warrior_battle",
+      "title": "Epic Battle Scene — Horse Gallop → Katana Sword Unsheathe → Stadium Crowd Cheer",
+      "prompt": "horse gallop followed by sword unsheathe then stadium crowd cheer",
+      "filename": "sfx_warrior_battle.mp3",
+      "duration_sec": 8.5,
+      "layers": [
+        "horse-gallop",
+        "sword-unsheathe",
+        "applause"
+      ],
+      "quality_score": 96.0,
+      "iterations_run": 1,
+      "lufs": -15.1,
+      "true_peak_dbtp": -1.9,
+      "stereo_width": 1.106,
+      "phase_correlation": -0.101,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 96.0,
+          "issues": [],
+          "lufs": -15.1,
+          "true_peak_dbtp": -1.9,
+          "stereo": {
+            "phase_correlation": -0.101,
+            "stereo_width_ratio": 1.106
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "sfx_magic_reveal",
+      "title": "Festive / Fantasy Reveal — Wide-Stereo Sparkling Magic Glissando & Chime",
+      "prompt": "bright magic sparkle shimmer festive chime reveal",
+      "filename": "sfx_magic_reveal.mp3",
+      "duration_sec": 5.5,
+      "layers": [
+        "magic-shimmer"
+      ],
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.1,
+      "true_peak_dbtp": -10.0,
+      "stereo_width": 0.692,
+      "phase_correlation": 0.353,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.1,
+          "true_peak_dbtp": -10.0,
+          "stereo": {
+            "phase_correlation": 0.353,
+            "stereo_width_ratio": 0.692
+          },
+          "next_tuning": []
+        }
+      ]
+    }
+  ],
+  "bgm": [
+    {
+      "slug": "bgm_carnatic_festive",
+      "title": "Carnatic Festive & Pongal Dawn (Shankarabharanam Flute + Tanpura + Mridangam)",
+      "mood": "carnatic_festive",
+      "bpm": 94.0,
+      "filename": "bgm_carnatic_festive.mp3",
+      "duration_sec": 16.0,
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.0,
+      "true_peak_dbtp": -5.2,
+      "stereo_width": 0.452,
+      "phase_correlation": 0.669,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.0,
+          "true_peak_dbtp": -5.2,
+          "stereo": {
+            "phase_correlation": 0.669,
+            "stereo_width_ratio": 0.452
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "bgm_tamil_heroic",
+      "title": "South Indian Cinema Heroic Mass Score (Cello/Brass Ostinato + Parai/Taiko Drums)",
+      "mood": "tamil_cinema_heroic",
+      "bpm": 106.0,
+      "filename": "bgm_tamil_heroic.mp3",
+      "duration_sec": 16.0,
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.1,
+      "true_peak_dbtp": -4.0,
+      "stereo_width": 0.383,
+      "phase_correlation": 0.752,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.1,
+          "true_peak_dbtp": -4.0,
+          "stereo": {
+            "phase_correlation": 0.752,
+            "stereo_width_ratio": 0.383
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "bgm_lofi_podcast",
+      "title": "Lo-Fi Chill Podcast Groove (Rhodes Maj7 + Sub-Bass + Vocal Pocket Carved)",
+      "mood": "lofi_podcast",
+      "bpm": 78.0,
+      "filename": "bgm_lofi_podcast.mp3",
+      "duration_sec": 16.0,
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.2,
+      "true_peak_dbtp": -2.2,
+      "stereo_width": 0.242,
+      "phase_correlation": 0.892,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.2,
+          "true_peak_dbtp": -2.2,
+          "stereo": {
+            "phase_correlation": 0.892,
+            "stereo_width_ratio": 0.242
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "bgm_cinematic_epic",
+      "title": "Hollywood Cinematic Trailer Underscore (Minor Strings + Taiko Drums)",
+      "mood": "cinematic_epic",
+      "bpm": 86.0,
+      "filename": "bgm_cinematic_epic.mp3",
+      "duration_sec": 16.0,
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.1,
+      "true_peak_dbtp": -4.2,
+      "stereo_width": 0.406,
+      "phase_correlation": 0.721,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.1,
+          "true_peak_dbtp": -4.2,
+          "stereo": {
+            "phase_correlation": 0.721,
+            "stereo_width_ratio": 0.406
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "bgm_emotional_piano",
+      "title": "Emotional Felt Piano & Strings (Storytelling / Documentary Bed)",
+      "mood": "emotional_piano",
+      "bpm": 68.0,
+      "filename": "bgm_emotional_piano.mp3",
+      "duration_sec": 16.0,
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.3,
+      "true_peak_dbtp": -2.6,
+      "stereo_width": 0.293,
+      "phase_correlation": 0.85,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.3,
+          "true_peak_dbtp": -2.6,
+          "stereo": {
+            "phase_correlation": 0.85,
+            "stereo_width_ratio": 0.293
+          },
+          "next_tuning": []
+        }
+      ]
+    },
+    {
+      "slug": "bgm_suspense_thriller",
+      "title": "Dark Suspense & Mystery Thriller (Minor-2nd Tension + Sub Pulse)",
+      "mood": "suspense_thriller",
+      "bpm": 96.0,
+      "filename": "bgm_suspense_thriller.mp3",
+      "duration_sec": 16.0,
+      "quality_score": 100.0,
+      "iterations_run": 1,
+      "lufs": -16.0,
+      "true_peak_dbtp": -4.4,
+      "stereo_width": 0.478,
+      "phase_correlation": 0.629,
+      "trace": [
+        {
+          "iteration": 1,
+          "score": 100.0,
+          "issues": [],
+          "lufs": -16.0,
+          "true_peak_dbtp": -4.4,
+          "stereo": {
+            "phase_correlation": 0.629,
+            "stereo_width_ratio": 0.478
+          },
+          "next_tuning": []
+        }
+      ]
+    }
+  ]
+}

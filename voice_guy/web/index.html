@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOICE GUY — Autonomous AI Voice Agent & Open Audio Studio</title>
+  <meta name="description" content="VOICE GUY is a free, open-source autonomous AI Voice Agent and ElevenLabs-compatible studio featuring Conversational Voice Agents, Speech Synthesis, Instant Voice Cloning, Sound Effects, Scribe STT, Multi-Speaker Studio, and Auto-Dubbing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/studio.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Navigation Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <div class="brand-header">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="9" width="2.6" height="6" rx="1.3" fill="currentColor"/>
+            <rect x="6.5" y="5" width="2.6" height="14" rx="1.3" fill="currentColor"/>
+            <rect x="11" y="2.5" width="2.6" height="19" rx="1.3" fill="#C85A32"/>
+            <rect x="15.5" y="6" width="2.6" height="12" rx="1.3" fill="currentColor"/>
+            <rect x="20" y="9.5" width="2.6" height="5" rx="1.3" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">VOICE GUY</span>
+          <span class="brand-sub">Open Voice OS</span>
+        </div>
+        <button class="icon-btn mobile-close" id="btn-close-sidebar" aria-label="Close navigation">&times;</button>
+      </div>
+
+      <nav class="nav-scroll">
+        <div class="nav-group">
+          <span class="nav-label">Autonomous Agents</span>
+          <button class="nav-item active" data-view="console" id="nav-console">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+            <span>Agent Console</span>
+          </button>
+          <button class="nav-item" data-view="agents" id="nav-agents">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+            <span>Voice Agents</span>
+          </button>
+        </div>
+
+        <div class="nav-group">
+          <span class="nav-label">Voice &amp; Audio</span>
+          <button class="nav-item" data-view="tts" id="nav-tts">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            <span>Speech Synthesis</span>
+          </button>
+          <button class="nav-item" data-view="cloning" id="nav-cloning">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h2"/><path d="M6 8v8"/><path d="M10 4v16"/><path d="M14 7v10"/><path d="M18 10v4"/><path d="M22 12h-2"/></svg>
+            <span>Voice Lab &amp; Cloning</span>
+          </button>
+          <button class="nav-item" data-view="sfx" id="nav-sfx">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18"/><path d="M8 8v8"/><path d="M16 6v12"/><path d="M4 11v2"/><path d="M20 10v4"/></svg>
+            <span>Sound Effects</span>
+          </button>
+          <button class="nav-item" data-view="isolator" id="nav-isolator">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 14a8 8 0 0 1 16 0"/><path d="M7 14a5 5 0 0 1 10 0"/><circle cx="12" cy="14" r="1.5"/><line x1="12" y1="15.5" x2="12" y2="21"/></svg>
+            <span>Isolator &amp; Voice Changer</span>
+          </button>
+        </div>
+
+        <div class="nav-group">
+          <span class="nav-label">Production</span>
+          <button class="nav-item" data-view="stt" id="nav-stt">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+            <span>Speech to Text</span>
+          </button>
+          <button class="nav-item" data-view="studio" id="nav-studio">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="9" y1="4" x2="9" y2="20"/></svg>
+            <span>Multi-Speaker Studio</span>
+          </button>
+          <button class="nav-item" data-view="dubbing" id="nav-dubbing">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+            <span>Auto-Dubbing</span>
+          </button>
+        </div>
+
+        <div class="nav-group">
+          <span class="nav-label">Library &amp; System</span>
+          <button class="nav-item" data-view="history" id="nav-history">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+            <span>History</span>
+          </button>
+          <button class="nav-item" data-view="api" id="nav-api">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <span>API &amp; CLI</span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="hw-card" id="sidebar-hw-status">
+          <span class="hw-title">Runtime</span>
+          <span class="hw-meta" id="hw-device-text">Detecting hardware...</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu" id="btn-open-sidebar" aria-label="Open navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div>
+            <h1 class="page-title" id="topbar-title">Agent Console</h1>
+            <p class="page-subtitle" id="topbar-subtitle">Direct VOICE GUY by voice or text — autonomous multi-step audio production.</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="cost-tag">100% Free &amp; Local-First</span>
+          <button class="btn btn-secondary btn-sm" id="btn-refresh-all">Refresh</button>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace">
+        <!-- ================= VIEW 1: AGENT CONSOLE ================= -->
+        <section class="view active" id="view-console">
+          <div class="console-layout">
+            <div class="console-main card">
+              <div class="console-header">
+                <div class="console-agent-picker">
+                  <label for="console-agent-select" class="field-label-inline">Active Agent</label>
+                  <select id="console-agent-select" class="input-select"></select>
+                </div>
+                <div class="console-actions">
+                  <label class="toggle-inline">
+                    <input type="checkbox" id="console-speak-reply" checked />
+                    <span>Auto-speak replies</span>
+                  </label>
+                  <button class="btn btn-ghost btn-sm" id="btn-clear-console">Clear</button>
+                </div>
+              </div>
+
+              <div class="chat-feed" id="console-feed"></div>
+
+              <div class="prompt-chips" id="console-chips">
+                <button class="chip" data-prompt="Narrate a dramatic trailer about exploring Europa in a deep British voice with thunder sound effects behind it">Trailer + Thunder SFX</button>
+                <button class="chip" data-prompt="Create a 2-speaker podcast about open-source AI agents">2-Speaker Podcast</button>
+                <button class="chip" data-prompt="Generate a 4 second sci-fi laser whoosh sound effect">4s Sci-Fi SFX</button>
+                <button class="chip" data-prompt="Translate and speak in Hindi: Welcome to VOICE GUY, your free AI audio studio.">Speak in Hindi</button>
+                <button class="chip" data-prompt="Check system status">System Status</button>
+              </div>
+
+              <form class="console-composer" id="console-form">
+                <div class="composer-attachment" id="console-attachment-bar" hidden>
+                  <span id="console-attachment-name"></span>
+                  <button type="button" class="icon-btn" id="btn-remove-attachment" aria-label="Remove file">&times;</button>
+                </div>
+                <div class="composer-row">
+                  <label class="icon-btn attach-btn" title="Attach audio or video for cloning, transcription, or dubbing" for="console-file-input">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                    <input type="file" id="console-file-input" accept="audio/*,video/*" hidden />
+                  </label>
+                  <button type="button" class="icon-btn mic-btn" id="btn-console-mic" title="Record voice command">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                  </button>
+                  <input type="text" id="console-input" class="composer-input" placeholder="Tell VOICE GUY what to produce, or tap the mic and speak..." autocomplete="off" />
+                  <button type="submit" class="btn btn-primary" id="btn-console-send">Run Agent</button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="console-rail">
+              <div class="card rail-card">
+                <h2 class="section-heading">Agent Capabilities</h2>
+                <ul class="capability-list">
+                  <li><strong>Autonomous Production</strong><span>Chains narration, SFX, mixing, and mastering in one prompt.</span></li>
+                  <li><strong>Instant Voice Cloning</strong><span>Attach audio + say "Clone this voice as Alex".</span></li>
+                  <li><strong>Multi-Speaker Podcasts</strong><span>Drafts dialogue, casts voices, renders audio &amp; SRT.</span></li>
+                  <li><strong>Scribe Transcription</strong><span>Attach audio/video + say "Transcribe to SRT".</span></li>
+                  <li><strong>Auto-Dubbing</strong><span>Attach media + say "Dub this into Spanish".</span></li>
+                </ul>
+              </div>
+              <div class="card rail-card">
+                <h2 class="section-heading">Voice Brain</h2>
+                <p class="muted-copy" id="console-brain-status">Checking built-in planner &amp; local Ollama status...</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 2: CONVERSATIONAL VOICE AGENTS ================= -->
+        <section class="view" id="view-agents">
+          <div class="two-col-layout">
+            <div class="card panel">
+              <div class="panel-header">
+                <h2 class="section-heading">Your Voice Agents</h2>
+                <button class="btn btn-primary btn-sm" id="btn-new-agent">+ New Agent</button>
+              </div>
+              <div class="agent-grid" id="agents-list"></div>
+            </div>
+
+            <div class="card panel">
+              <div class="panel-header">
+                <h2 class="section-heading" id="agent-form-title">Create Conversational Voice Agent</h2>
+              </div>
+              <form id="agent-editor-form" class="stack-form">
+                <input type="hidden" id="agent-edit-id" value="" />
+                <div class="form-row-2">
+                  <label class="field">
+                    <span>Agent Name</span>
+                    <input type="text" id="agent-name" class="input-text" placeholder="e.g. Maya — Support Agent" required />
+                  </label>
+                  <label class="field">
+                    <span>Role / Title</span>
+                    <input type="text" id="agent-role" class="input-text" placeholder="e.g. Product Specialist" />
+                  </label>
+                </div>
+                <div class="form-row-2">
+                  <label class="field">
+                    <span>Assigned Voice (Built-in or Cloned)</span>
+                    <select id="voice-guy-select" class="input-select"></select>
+                  </label>
+                  <label class="field">
+                    <span>Primary Language</span>
+                    <input type="text" id="agent-language" class="input-text" value="en" placeholder="en, es, hi, ta..." />
+                  </label>
+                </div>
+                <div class="form-row-2">
+                  <label class="field">
+                    <span>Speaking Speed (<output id="agent-speed-val">1.0</output>&times;)</span>
+                    <input type="range" id="agent-speed" min="0.7" max="1.5" step="0.05" value="1.0" />
+                  </label>
+                  <label class="field">
+                    <span>Pitch Offset (<output id="agent-pitch-val">0</output> st)</span>
+                    <input type="range" id="agent-pitch" min="-6" max="6" step="0.5" value="0" />
+                  </label>
+                </div>
+                <label class="field">
+                  <span>First Greeting Message</span>
+                  <input type="text" id="agent-first-msg" class="input-text" placeholder="Hello! How can I help you today?" />
+                </label>
+                <label class="field">
+                  <span>System Prompt &amp; Persona Behavior</span>
+                  <textarea id="agent-system-prompt" class="input-textarea" rows="3" placeholder="Define tone, rules, and conversational style..."></textarea>
+                </label>
+                <label class="field">
+                  <span>Knowledge Notes (Context the agent references)</span>
+                  <textarea id="agent-knowledge" class="input-textarea" rows="3" placeholder="Product facts, FAQs, pricing, or instructions..."></textarea>
+                </label>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="btn-save-agent">Save Voice Agent</button>
+                  <button type="button" class="btn btn-ghost" id="btn-reset-agent-form">Reset</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 3: SPEECH SYNTHESIS (TTS) ================= -->
+        <section class="view" id="view-tts">
+          <div class="studio-split">
+            <div class="card editor-card">
+              <div class="editor-toolbar">
+                <span class="editor-label">Script</span>
+                <div class="editor-meta">
+                  <span id="tts-char-count" class="mono-muted">0 chars</span>
+                  <button class="btn btn-ghost btn-sm" id="btn-tts-sample">Load Sample</button>
+                </div>
+              </div>
+              <div class="prompt-chips" id="tts-tag-chips">
+                <button type="button" class="chip" data-tag="[pause 0.8s] ">+ [pause]</button>
+                <button type="button" class="chip" data-tag="[laughs] ">+ [laughs]</button>
+                <button type="button" class="chip" data-tag="[sighs] ">+ [sighs]</button>
+                <button type="button" class="chip" data-tag="[gasp] ">+ [gasp]</button>
+                <button type="button" class="chip" data-tag="[whisper] ... [/whisper] ">+ [whisper]</button>
+                <button type="button" class="chip" data-tag="[dramatic] ... [/dramatic] ">+ [dramatic]</button>
+                <button type="button" class="chip" data-tag="[excited] ... [/excited] ">+ [excited]</button>
+              </div>
+              <textarea id="tts-text" class="script-textarea" placeholder="Start typing or paste any script (supports inline tags like [whisper], [laughs], [sighs], [pause])..."></textarea>
+              <div class="editor-footer">
+                <div class="quick-formats">
+                  <label class="field-label-inline" for="tts-format">Format</label>
+                  <select id="tts-format" class="input-select input-select-sm">
+                    <option value="mp3">MP3 (192k)</option>
+                    <option value="wav">WAV (Lossless)</option>
+                    <option value="ogg">OGG Opus</option>
+                    <option value="flac">FLAC</option>
+                  </select>
+                </div>
+                <button class="btn btn-primary btn-lg" id="btn-tts-generate">Generate Speech</button>
+              </div>
+            </div>
+
+            <aside class="card inspector-card">
+              <h2 class="section-heading">Voice Settings</h2>
+              <div class="stack-form">
+                <label class="field">
+                  <span>Search Voices</span>
+                  <input type="text" id="tts-voice-search" class="input-text" placeholder="Filter 300+ voices (e.g. Hindi, British, Cloned)..." />
+                </label>
+                <label class="field">
+                  <span>Selected Voice</span>
+                  <select id="tts-voice-select" class="input-select"></select>
+                </label>
+                <label class="field">
+                  <span>Engine</span>
+                  <select id="tts-engine-select" class="input-select">
+                    <option value="auto">Auto (Best for selected voice)</option>
+                    <option value="edge-tts">Edge-TTS (300+ Hybrid Free Voices)</option>
+                    <option value="kokoro">Kokoro-82M (100% Offline Local)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Expression / Emotion</span>
+                  <select id="tts-expression-select" class="input-select">
+                    <option value="neutral">Neutral (Balanced Studio)</option>
+                    <option value="storyteller">Storyteller (Warm Narrative)</option>
+                    <option value="dramatic">Dramatic (Cinematic Trailer)</option>
+                    <option value="cheerful">Cheerful (Bright &amp; Upbeat)</option>
+                    <option value="excited">Excited (High Energy)</option>
+                    <option value="calm">Calm (Soothing &amp; Soft)</option>
+                    <option value="sad">Sad (Soft &amp; Emotive)</option>
+                    <option value="whisper">Whisper (Close Intimate)</option>
+                    <option value="angry">Angry (Intense &amp; Assertive)</option>
+                    <option value="news">News Anchor (Crisp Broadcast)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Speed <output id="tts-speed-val">1.00</output>&times;</span>
+                  <input type="range" id="tts-speed" min="0.5" max="2.0" step="0.05" value="1.0" />
+                </label>
+                <label class="field">
+                  <span>Pitch <output id="tts-pitch-val">0.0</output> semitones</span>
+                  <input type="range" id="tts-pitch" min="-8" max="8" step="0.5" value="0" />
+                </label>
+                <label class="field">
+                  <span>Stability <output id="tts-stability-val">0.50</output></span>
+                  <input type="range" id="tts-stability" min="0" max="1" step="0.05" value="0.5" />
+                </label>
+                <label class="field">
+                  <span>Similarity Boost (Cloned Voices) <output id="tts-sim-val">0.78</output></span>
+                  <input type="range" id="tts-similarity" min="0" max="1" step="0.05" value="0.78" />
+                </label>
+                <button class="btn btn-secondary" id="btn-tts-preview-voice" type="button">Preview Selected Voice</button>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 4: VOICE LAB & INSTANT CLONING ================= -->
+        <section class="view" id="view-cloning">
+          <div class="two-col-layout">
+            <div class="card panel">
+              <div class="panel-header">
+                <h2 class="section-heading">Instant Voice Cloning</h2>
+                <span class="badge" id="clone-engine-badge">voice-guy-vc</span>
+              </div>
+              <p class="muted-copy">Upload a 5&ndash;60 second clean speech sample or record directly from your microphone. VOICE GUY extracts pitch (F0), vocal cadence, and 24-band LTAS spectral timbre — and automatically upgrades to Chatterbox / F5-TTS / XTTS-v2 if installed.</p>
+              <form id="clone-form" class="stack-form">
+                <label class="field">
+                  <span>Voice Name</span>
+                  <input type="text" id="clone-name" class="input-text" placeholder="e.g. Founder Voice" required />
+                </label>
+                <label class="field">
+                  <span>Description</span>
+                  <input type="text" id="clone-desc" class="input-text" placeholder="Warm studio narrator, podcast host..." />
+                </label>
+                <div class="dropzone" id="clone-dropzone">
+                  <input type="file" id="clone-files" accept="audio/*" multiple hidden />
+                  <p><strong>Drop audio samples here</strong> or <button type="button" class="link-btn" id="btn-clone-browse">browse files</button></p>
+                  <span class="muted-copy" id="clone-files-label">WAV, MP3, M4A, OGG supported</span>
+                </div>
+                <div class="record-bar">
+                  <button type="button" class="btn btn-secondary" id="btn-clone-record">Record Sample with Mic</button>
+                  <span id="clone-record-status" class="mono-muted"></span>
+                </div>
+                <label class="toggle-inline">
+                  <input type="checkbox" id="clone-consent" checked required />
+                  <span>I confirm I own or have explicit permission to clone this voice (AI provenance metadata enabled).</span>
+                </label>
+                <button type="submit" class="btn btn-primary" id="btn-clone-submit">Clone Voice Instantly</button>
+              </form>
+            </div>
+
+            <div class="card panel">
+              <div class="panel-header">
+                <h2 class="section-heading">Cloned Voices &amp; Library</h2>
+                <div class="inline-filters">
+                  <select id="library-cat-filter" class="input-select input-select-sm">
+                    <option value="">All Categories</option>
+                    <option value="cloned">Cloned Voices</option>
+                    <option value="offline">Offline (Kokoro)</option>
+                    <option value="premade">Premade (Edge-TTS)</option>
+                  </select>
+                  <input type="text" id="library-search" class="input-text input-text-sm" placeholder="Search language or name..." />
+                </div>
+              </div>
+              <div class="voice-list" id="voice-library-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 5: SOUND EFFECTS ================= -->
+        <section class="view" id="view-sfx">
+          <div class="card panel narrow-panel">
+            <h2 class="section-heading">Text to Sound Effects</h2>
+            <p class="muted-copy">Describe any sound effect, foley texture, multi-event sequence ("door knock followed by footsteps then thunder"), weather ambience, or UI chime in crisp 44.1 kHz stereo.</p>
+            <form id="sfx-form" class="stack-form">
+              <label class="field">
+                <span>Sound Description</span>
+                <textarea id="sfx-prompt" class="input-textarea" rows="3" placeholder="e.g. Door knock followed by footsteps and rolling distant thunder" required></textarea>
+              </label>
+              <div class="prompt-chips" id="sfx-chips">
+                <button type="button" class="chip" data-sfx="Rolling thunder crack with heavy rain">Thunder + Rain</button>
+                <button type="button" class="chip" data-sfx="Door knock followed by footsteps then thunder">Multi-Event Scene</button>
+                <button type="button" class="chip" data-sfx="Cinematic sci-fi laser zap with electric glitch">Sci-Fi Laser</button>
+                <button type="button" class="chip" data-sfx="Fast stereo whoosh transition">Whoosh Transition</button>
+                <button type="button" class="chip" data-sfx="Submarine sonar ping in dark ocean">Sonar Ping</button>
+                <button type="button" class="chip" data-sfx="Mechanical keyboard typing in quiet studio">Keyboard Typing</button>
+                <button type="button" class="chip" data-sfx="Deep cinematic trailer braam bass drop">Trailer Braam</button>
+                <button type="button" class="chip" data-sfx="Audience applause and cheer">Applause</button>
+              </div>
+              <div class="form-row-3">
+                <label class="field">
+                  <span>Duration (<output id="sfx-dur-val">4.0</output>s)</span>
+                  <input type="range" id="sfx-duration" min="0.5" max="15" step="0.5" value="4.0" />
+                </label>
+                <label class="field">
+                  <span>Prompt Intensity (<output id="sfx-inf-val">0.50</output>)</span>
+                  <input type="range" id="sfx-influence" min="0" max="1" step="0.05" value="0.5" />
+                </label>
+                <label class="field">
+                  <span>Format</span>
+                  <select id="sfx-format" class="input-select">
+                    <option value="mp3">MP3 Stereo</option>
+                    <option value="wav">WAV 44.1kHz</option>
+                  </select>
+                </label>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="btn-sfx-generate">Generate Sound Effect</button>
+              </div>
+            </form>
+            <div id="sfx-result-box" class="result-banner" hidden></div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 5B: VOICE ISOLATOR & SPEECH-TO-SPEECH ================= -->
+        <section class="view" id="view-isolator">
+          <div class="two-col-layout">
+            <div class="card panel">
+              <h2 class="section-heading">Voice Isolator (Noise &amp; Music Removal)</h2>
+              <p class="muted-copy">Strip background noise, hum, hiss, and ambient music from any recording or video clip using spectral Wiener denoising (auto-upgrades to Demucs if installed).</p>
+              <form id="iso-form" class="stack-form">
+                <div class="dropzone" id="iso-dropzone">
+                  <input type="file" id="iso-file" accept="audio/*,video/*" hidden />
+                  <p><strong>Drop noisy audio or video</strong> or <button type="button" class="link-btn" id="btn-iso-browse">browse</button></p>
+                  <span class="muted-copy" id="iso-file-label">WAV, MP3, M4A, MP4, WebM</span>
+                </div>
+                <label class="field">
+                  <span>Isolation Strength (<output id="iso-strength-val">0.85</output>)</span>
+                  <input type="range" id="iso-strength" min="0.3" max="1.0" step="0.05" value="0.85" />
+                </label>
+                <button type="submit" class="btn btn-primary" id="btn-iso-run">Isolate Clean Vocals</button>
+              </form>
+              <div id="iso-result-box" class="result-banner" hidden></div>
+            </div>
+
+            <div class="card panel">
+              <h2 class="section-heading">Speech-to-Speech (Voice Changer)</h2>
+              <p class="muted-copy">Transform any spoken recording into another built-in, offline, or cloned voice while preserving your exact phrasing, timing, and pauses.</p>
+              <form id="s2s-form" class="stack-form">
+                <div class="dropzone" id="s2s-dropzone">
+                  <input type="file" id="s2s-file" accept="audio/*,video/*" hidden />
+                  <p><strong>Drop source speech clip</strong> or <button type="button" class="link-btn" id="btn-s2s-browse">browse</button></p>
+                  <span class="muted-copy" id="s2s-file-label">WAV, MP3, M4A, OGG, WebM</span>
+                </div>
+                <label class="field">
+                  <span>Target Voice</span>
+                  <select id="s2s-voice-select" class="input-select"></select>
+                </label>
+                <label class="field">
+                  <span>Delivery Expression</span>
+                  <select id="s2s-expression" class="input-select">
+                    <option value="neutral">Neutral</option>
+                    <option value="dramatic">Dramatic</option>
+                    <option value="cheerful">Cheerful</option>
+                    <option value="excited">Excited</option>
+                    <option value="calm">Calm</option>
+                    <option value="whisper">Whisper</option>
+                  </select>
+                </label>
+                <button type="submit" class="btn btn-primary" id="btn-s2s-run">Convert Voice</button>
+              </form>
+              <div id="s2s-result-box" class="result-banner" hidden></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 6: SPEECH TO TEXT (SCRIBE) ================= -->
+        <section class="view" id="view-stt">
+          <div class="two-col-layout">
+            <div class="card panel">
+              <h2 class="section-heading">Scribe — Speech to Text</h2>
+              <p class="muted-copy">Accurate multilingual transcription powered by Faster-Whisper with word-level timestamps, automatic speaker diarization, and instant SRT / VTT export.</p>
+              <form id="stt-form" class="stack-form">
+                <div class="dropzone" id="stt-dropzone">
+                  <input type="file" id="stt-file" accept="audio/*,video/*" hidden />
+                  <p><strong>Drop audio or video file</strong> or <button type="button" class="link-btn" id="btn-stt-browse">choose file</button></p>
+                  <span class="muted-copy" id="stt-file-label">MP3, WAV, M4A, MP4, MOV, WebM</span>
+                </div>
+                <div class="record-bar">
+                  <button type="button" class="btn btn-secondary" id="btn-stt-record">Record with Mic</button>
+                  <span id="stt-record-status" class="mono-muted"></span>
+                </div>
+                <div class="form-row-2">
+                  <label class="field">
+                    <span>Language (blank = Auto-detect)</span>
+                    <input type="text" id="stt-lang" class="input-text" placeholder="auto, en, hi, es, ta..." />
+                  </label>
+                  <label class="field">
+                    <span>Whisper Model</span>
+                    <select id="stt-model" class="input-select">
+                      <option value="tiny">Tiny (Fastest on CPU)</option>
+                      <option value="base">Base (Balanced)</option>
+                      <option value="small">Small (High Accuracy)</option>
+                      <option value="medium">Medium (Studio Quality)</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="toggle-inline">
+                  <input type="checkbox" id="stt-diarize" checked />
+                  <span>Identify Speakers (Multi-Speaker Diarization)</span>
+                </label>
+                <button type="submit" class="btn btn-primary" id="btn-stt-run">Transcribe Media</button>
+              </form>
+            </div>
+
+            <div class="card panel">
+              <div class="panel-header">
+                <h2 class="section-heading">Transcript &amp; Subtitles</h2>
+                <div class="tab-pills" id="stt-output-tabs">
+                  <button class="tab-pill active" data-stt-tab="text">Text</button>
+                  <button class="tab-pill" data-stt-tab="srt">SRT</button>
+                  <button class="tab-pill" data-stt-tab="vtt">VTT</button>
+                  <button class="tab-pill" data-stt-tab="segments">Timeline</button>
+                </div>
+              </div>
+              <div id="stt-meta" class="mono-muted mb-8">No transcript yet.</div>
+              <pre id="stt-output" class="code-output">Upload or record audio on the left to generate a timestamped transcript.</pre>
+              <div class="form-actions mt-12">
+                <button class="btn btn-secondary btn-sm" id="btn-stt-copy">Copy</button>
+                <button class="btn btn-secondary btn-sm" id="btn-stt-download-srt">Download .SRT</button>
+                <button class="btn btn-secondary btn-sm" id="btn-stt-download-vtt">Download .VTT</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 7: MULTI-SPEAKER STUDIO ================= -->
+        <section class="view" id="view-studio">
+          <div class="studio-project-layout">
+            <aside class="card panel project-sidebar">
+              <div class="panel-header">
+                <h2 class="section-heading">Projects</h2>
+                <button class="btn btn-primary btn-sm" id="btn-create-project">+ New</button>
+              </div>
+              <div id="studio-projects-list" class="project-list"></div>
+            </aside>
+
+            <div class="card panel project-editor">
+              <div class="panel-header">
+                <div>
+                  <h2 class="section-heading" id="studio-project-title">Select or Create a Studio Project</h2>
+                  <p class="muted-copy" id="studio-project-desc">Build multi-speaker podcasts, audiobooks, and scripted dialogues with automatic loudness mastering and SRT subtitles.</p>
+                </div>
+                <div class="form-actions">
+                  <button class="btn btn-secondary btn-sm" id="btn-studio-add-block">+ Add Speaker Line</button>
+                  <button class="btn btn-secondary btn-sm" id="btn-studio-save">Save</button>
+                  <button class="btn btn-primary btn-sm" id="btn-studio-render">Render &amp; Master</button>
+                </div>
+              </div>
+
+              <div class="studio-bg-bar" id="studio-bg-bar" hidden>
+                <label class="field-label-inline">Background Music (optional, auto-ducked):</label>
+                <input type="file" id="studio-bg-file" accept="audio/*" />
+                <button class="btn btn-secondary btn-sm" id="btn-studio-upload-bg">Attach Bed</button>
+                <span id="studio-bg-status" class="mono-muted"></span>
+              </div>
+
+              <div id="studio-blocks-container" class="blocks-list"></div>
+              <div id="studio-render-result" class="result-banner" hidden></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 8: AUTO-DUBBING ================= -->
+        <section class="view" id="view-dubbing">
+          <div class="two-col-layout">
+            <div class="card panel">
+              <h2 class="section-heading">Auto-Dubbing (Audio &amp; Video)</h2>
+              <p class="muted-copy">Upload any audio or video clip. VOICE GUY transcribes speech, translates every segment, re-synthesizes with timing alignment, blends the ambient bed, generates SRT captions, and remuxes your dubbed video.</p>
+              <form id="dub-form" class="stack-form">
+                <div class="dropzone" id="dub-dropzone">
+                  <input type="file" id="dub-file" accept="audio/*,video/*" hidden />
+                  <p><strong>Drop audio or video to dub</strong> or <button type="button" class="link-btn" id="btn-dub-browse">browse</button></p>
+                  <span class="muted-copy" id="dub-file-label">MP4, MOV, WebM, MP3, WAV</span>
+                </div>
+                <div class="form-row-2">
+                  <label class="field">
+                    <span>Source Language</span>
+                    <select id="dub-source-lang" class="input-select">
+                      <option value="auto">Auto-detect</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Target Language</span>
+                    <select id="dub-target-lang" class="input-select"></select>
+                  </label>
+                </div>
+                <label class="field">
+                  <span>Target Voice (leave Auto for native language match)</span>
+                  <select id="dub-voice-select" class="input-select">
+                    <option value="">Auto-match native speaker</option>
+                  </select>
+                </label>
+                <label class="toggle-inline">
+                  <input type="checkbox" id="dub-clone-voice" />
+                  <span>Auto-profile &amp; preserve original speaker's vocal tone</span>
+                </label>
+                <button type="submit" class="btn btn-primary" id="btn-dub-start">Start Auto-Dubbing</button>
+              </form>
+            </div>
+
+            <div class="card panel">
+              <div class="panel-header">
+                <h2 class="section-heading">Dubbing Jobs</h2>
+                <button class="btn btn-ghost btn-sm" id="btn-refresh-dubs">Refresh</button>
+              </div>
+              <div id="dubbing-jobs-list" class="jobs-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 9: HISTORY ================= -->
+        <section class="view" id="view-history">
+          <div class="card panel">
+            <div class="panel-header">
+              <h2 class="section-heading">Generation History</h2>
+              <div class="inline-filters">
+                <select id="history-type-filter" class="input-select input-select-sm">
+                  <option value="">All Types</option>
+                  <option value="agent">Agent Productions</option>
+                  <option value="tts">Speech Synthesis</option>
+                  <option value="sfx">Sound Effects</option>
+                  <option value="studio">Studio Renders</option>
+                  <option value="dubbing">Auto-Dubbing</option>
+                  <option value="stt">Transcripts</option>
+                </select>
+                <button class="btn btn-secondary btn-sm" id="btn-refresh-history">Refresh</button>
+              </div>
+            </div>
+            <div id="history-list" class="history-list"></div>
+          </div>
+        </section>
+
+        <!-- ================= VIEW 10: API & CLI ================= -->
+        <section class="view" id="view-api">
+          <div class="two-col-layout">
+            <div class="card panel">
+              <h2 class="section-heading">ElevenLabs-Compatible API &amp; Agent SDK</h2>
+              <p class="muted-copy">Point any existing ElevenLabs client or script to this server &mdash; zero billing, zero API keys required.</p>
+              <div class="code-block-group">
+                <h3>1. Talk to VOICE GUY (REST)</h3>
+                <pre class="code-output" id="snippet-agent"></pre>
+                <h3>2. Drop-in ElevenLabs Text-to-Speech (curl)</h3>
+                <pre class="code-output" id="snippet-tts"></pre>
+                <h3>3. Instant Voice Cloning &amp; Sound Effects</h3>
+                <pre class="code-output" id="snippet-sfx"></pre>
+                <h3>4. CLI Commands (voice-guy)</h3>
+                <pre class="code-output">voice-guy serve --port 8000
+voice-guy ask "Create a 2-speaker podcast about Mars"
+voice-guy tts "Hello from VOICE GUY" --voice Adam --out hello.mp3
+voice-guy clone create --name "Founder" --sample voice.wav
+voice-guy sfx "rolling thunder with heavy rain" --duration 5 --out storm.mp3
+voice-guy stt lecture.mp3 --format srt --out lecture.srt
+voice-guy dub demo.mp4 --target hi --out demo_hi.mp4
+voice-guy status</pre>
+              </div>
+            </div>
+            <div class="card panel">
+              <h2 class="section-heading">System &amp; Engine Diagnostics</h2>
+              <div id="system-diag-grid" class="diag-list"></div>
+              <div class="mt-16">
+                <a href="/docs" target="_blank" rel="noopener" class="btn btn-secondary">Open Interactive Swagger /docs</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Persistent Bottom Studio Waveform Player -->
+      <footer class="player-bar" id="player-bar" aria-label="Audio Player">
+        <div class="player-controls">
+          <button class="play-circle" id="player-play-btn" aria-label="Play or pause">
+            <svg id="player-icon-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <svg id="player-icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" hidden><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          </button>
+          <div class="player-meta">
+            <div class="player-title" id="player-title">Ready &mdash; VOICE GUY Studio</div>
+            <div class="player-sub" id="player-sub">Generate speech, SFX, or run an agent task to listen</div>
+          </div>
+        </div>
+        <div class="player-wave-wrap">
+          <span class="mono-muted time-readout" id="player-current">0:00</span>
+          <canvas id="player-waveform" width="480" height="40" aria-label="Audio waveform scrubber"></canvas>
+          <span class="mono-muted time-readout" id="player-duration">0:00</span>
+        </div>
+        <div class="player-right">
+          <button class="btn btn-ghost btn-sm mono-muted" id="player-rate-btn" title="Playback speed">1.0&times;</button>
+          <a class="btn btn-secondary btn-sm" id="player-download" href="#" download hidden>Download</a>
+        </div>
+        <audio id="global-audio" preload="metadata"></audio>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
